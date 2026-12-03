@@ -1,0 +1,7 @@
+threads: 1                   # all latency is measured on one CPU thread
+latency_queries: 300         # per split, timed end to end: retrieval, features, cross-encoder, ranker, collapse
+tiers:                       # named after the depths a search API sells: cheaper and faster to slower and better
+  flash: {cross_depth: 0, ranker: flash, runtime: none}
+  fast: {cross_depth: 10, ranker: full, runtime: onnx-int8}
+  standard: {cross_depth: 30, ranker: full, runtime: onnx-fp32}
+cost: {vcpu_hour_usd: 0.04}  # assumed on-demand price of one vCPU-hour; cost per 1,000 queries = CPU time x price

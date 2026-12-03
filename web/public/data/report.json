@@ -1,0 +1,1905 @@
+{
+ "dev": {
+  "split": "dev",
+  "machine": {
+   "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+   "torch": "2.15.0+cu132",
+   "lightgbm": "4.7.0",
+   "python": "3.13.18"
+  },
+  "artifacts": {
+   "key": "eb21f84a0d24",
+   "dense": {
+    "seconds": 1056.6101727485657,
+    "pairs": 20000
+   },
+   "cross": {
+    "seconds": 643.905519247055,
+    "pairs": 80000
+   }
+  },
+  "queries": 1500,
+  "candidates_per_query": 100,
+  "index_pages": 55762,
+  "page_kinds": {
+   "reference": 20239,
+   "stale": 11559,
+   "mirror": 20148,
+   "spam": 3816
+  },
+  "slices": {
+   "all": 1500,
+   "fact changed (stale copies exist)": 111,
+   "number, unchanged": 183,
+   "no number in the answer": 1206,
+   "question asks for a number": 220
+  },
+  "table": {
+   "hybrid": {
+    "all": {
+     "grounded": 0.774,
+     "current": 0.7993333333333333,
+     "conflict": 0.042,
+     "ndcg": 0.63268308890798,
+     "rr": 0.6563139092682327,
+     "dup_share": 0.4030666666666667,
+     "spam_share": 0.15473333333333336
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.44144144144144143,
+     "current": 0.7837837837837838,
+     "conflict": 0.5495495495495496,
+     "ndcg": 0.6000106688563108,
+     "rr": 0.5380230767637019,
+     "dup_share": 0.4972972972972973,
+     "spam_share": 0.10720720720720721
+    },
+    "number, unchanged": {
+     "grounded": 0.8306010928961749,
+     "current": 0.8306010928961749,
+     "conflict": 0.01092896174863388,
+     "ndcg": 0.6618041519283124,
+     "rr": 0.695517801661167,
+     "dup_share": 0.4114754098360656,
+     "spam_share": 0.14426229508196725
+    },
+    "no number in the answer": {
+     "grounded": 0.7960199004975125,
+     "current": 0.7960199004975125,
+     "conflict": 0.0,
+     "ndcg": 0.6312713841758195,
+     "rr": 0.6612525246082792,
+     "dup_share": 0.39311774461028187,
+     "spam_share": 0.16069651741293534
+    },
+    "question asks for a number": {
+     "grounded": 0.6909090909090909,
+     "current": 0.8,
+     "conflict": 0.19090909090909092,
+     "ndcg": 0.6231283022943813,
+     "rr": 0.6222869512802034,
+     "dup_share": 0.43863636363636366,
+     "spam_share": 0.12681818181818183
+    }
+   },
+   "cross-encoder": {
+    "all": {
+     "grounded": 0.7373333333333333,
+     "current": 0.7593333333333333,
+     "conflict": 0.043333333333333335,
+     "ndcg": 0.634569499858936,
+     "rr": 0.6840861336279302,
+     "dup_share": 0.4358666666666666,
+     "spam_share": 0.07566666666666666
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.5225225225225225,
+     "current": 0.8108108108108109,
+     "conflict": 0.5675675675675675,
+     "ndcg": 0.6105459726836798,
+     "rr": 0.594342163967722,
+     "dup_share": 0.500900900900901,
+     "spam_share": 0.05585585585585585
+    },
+    "number, unchanged": {
+     "grounded": 0.7540983606557377,
+     "current": 0.7595628415300546,
+     "conflict": 0.01092896174863388,
+     "ndcg": 0.6369536745610657,
+     "rr": 0.6936430187955451,
+     "dup_share": 0.4644808743169399,
+     "spam_share": 0.061748633879781425
+    },
+    "no number in the answer": {
+     "grounded": 0.7545605306799337,
+     "current": 0.7545605306799337,
+     "conflict": 0.0,
+     "ndcg": 0.6364188427660368,
+     "rr": 0.6908959766184855,
+     "dup_share": 0.42553897180762856,
+     "spam_share": 0.07960199004975124
+    },
+    "question asks for a number": {
+     "grounded": 0.65,
+     "current": 0.759090909090909,
+     "conflict": 0.2,
+     "ndcg": 0.6143153350758128,
+     "rr": 0.6354567415491986,
+     "dup_share": 0.4640909090909091,
+     "spam_share": 0.06227272727272728
+    }
+   },
+   "production": {
+    "all": {
+     "grounded": 0.8133333333333334,
+     "current": 0.8346666666666667,
+     "conflict": 0.04466666666666667,
+     "ndcg": 0.6940466762828429,
+     "rr": 0.7591513426823343,
+     "dup_share": 0.4237333333333333,
+     "spam_share": 0.08433333333333334
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.5135135135135135,
+     "current": 0.8018018018018018,
+     "conflict": 0.5945945945945946,
+     "ndcg": 0.6438319149792059,
+     "rr": 0.6212362045173373,
+     "dup_share": 0.509009009009009,
+     "spam_share": 0.05765765765765765
+    },
+    "number, unchanged": {
+     "grounded": 0.8469945355191257,
+     "current": 0.8469945355191257,
+     "conflict": 0.00546448087431694,
+     "ndcg": 0.7084054003928996,
+     "rr": 0.784641388229368,
+     "dup_share": 0.43224043715846994,
+     "spam_share": 0.08251366120218578
+    },
+    "no number in the answer": {
+     "grounded": 0.835820895522388,
+     "current": 0.835820895522388,
+     "conflict": 0.0,
+     "ndcg": 0.6964896215503085,
+     "rr": 0.7679771320697368,
+     "dup_share": 0.41459369817578773,
+     "spam_share": 0.08706467661691543
+    },
+    "question asks for a number": {
+     "grounded": 0.75,
+     "current": 0.8454545454545455,
+     "conflict": 0.2,
+     "ndcg": 0.6700261913695512,
+     "rr": 0.707926109525648,
+     "dup_share": 0.45545454545454556,
+     "spam_share": 0.07636363636363637
+    }
+   },
+   "ranker-flash": {
+    "all": {
+     "grounded": 0.8586666666666667,
+     "current": 0.8606666666666667,
+     "conflict": 0.03933333333333333,
+     "ndcg": 0.7287566754100893,
+     "rr": 0.7884816769276897,
+     "dup_share": 0.43713333333333326,
+     "spam_share": 6.666666666666667e-05
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8018018018018018,
+     "current": 0.8288288288288288,
+     "conflict": 0.5225225225225225,
+     "ndcg": 0.7201468655200702,
+     "rr": 0.7550009622243435,
+     "dup_share": 0.5162162162162162,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8852459016393442,
+     "current": 0.8852459016393442,
+     "conflict": 0.00546448087431694,
+     "ndcg": 0.7274289375724121,
+     "rr": 0.782209622009158,
+     "dup_share": 0.4530054644808742,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8598673300165838,
+     "current": 0.8598673300165838,
+     "conflict": 0.0,
+     "ndcg": 0.7297505932559324,
+     "rr": 0.7925149649726007,
+     "dup_share": 0.4274461028192372,
+     "spam_share": 8.291873963515754e-05
+    },
+    "question asks for a number": {
+     "grounded": 0.8636363636363636,
+     "current": 0.8727272727272727,
+     "conflict": 0.17272727272727273,
+     "ndcg": 0.7194851376734082,
+     "rr": 0.7639996296127367,
+     "dup_share": 0.47636363636363643,
+     "spam_share": 0.0
+    }
+   },
+   "ranker": {
+    "all": {
+     "grounded": 0.8653333333333333,
+     "current": 0.868,
+     "conflict": 0.042666666666666665,
+     "ndcg": 0.7366627663713655,
+     "rr": 0.8011353363599725,
+     "dup_share": 0.4408666666666667,
+     "spam_share": 0.00020000000000000004
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8108108108108109,
+     "current": 0.8378378378378378,
+     "conflict": 0.5585585585585585,
+     "ndcg": 0.7432383946868317,
+     "rr": 0.7974347791014458,
+     "dup_share": 0.5153153153153153,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8688524590163934,
+     "current": 0.8743169398907104,
+     "conflict": 0.01092896174863388,
+     "ndcg": 0.7390333103360691,
+     "rr": 0.8032399231247491,
+     "dup_share": 0.46284153005464473,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8698175787728026,
+     "current": 0.8698175787728026,
+     "conflict": 0.0,
+     "ndcg": 0.7356978374422134,
+     "rr": 0.8011565821955797,
+     "dup_share": 0.4306799336650083,
+     "spam_share": 0.0002487562189054727
+    },
+    "question asks for a number": {
+     "grounded": 0.85,
+     "current": 0.8681818181818182,
+     "conflict": 0.19090909090909092,
+     "ndcg": 0.7348357849584416,
+     "rr": 0.7986532251418615,
+     "dup_share": 0.47681818181818186,
+     "spam_share": 0.0
+    }
+   },
+   "standard-no-freshness": {
+    "all": {
+     "grounded": 0.888,
+     "current": 0.888,
+     "conflict": 0.008666666666666666,
+     "ndcg": 0.5229533650120309,
+     "rr": 0.8115131822937695,
+     "dup_share": 0.0,
+     "spam_share": 0.00020000000000000004
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8198198198198198,
+     "current": 0.8198198198198198,
+     "conflict": 0.10810810810810811,
+     "ndcg": 0.502996795071257,
+     "rr": 0.780676859019113,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.9016393442622951,
+     "current": 0.9016393442622951,
+     "conflict": 0.00546448087431694,
+     "ndcg": 0.49522534744855495,
+     "rr": 0.8192823065894425,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8922056384742952,
+     "current": 0.8922056384742952,
+     "conflict": 0.0,
+     "ndcg": 0.5289976489900923,
+     "rr": 0.813172454381148,
+     "dup_share": 0.0,
+     "spam_share": 0.0002487562189054727
+    },
+    "question asks for a number": {
+     "grounded": 0.8772727272727273,
+     "current": 0.8772727272727273,
+     "conflict": 0.045454545454545456,
+     "ndcg": 0.49579170441899356,
+     "rr": 0.8007537715855787,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "standard-no-duplicates": {
+    "all": {
+     "grounded": 0.866,
+     "current": 0.8686666666666667,
+     "conflict": 0.042,
+     "ndcg": 0.7377466609072526,
+     "rr": 0.8021398795669947,
+     "dup_share": 0.4414666666666667,
+     "spam_share": 0.0004000000000000001
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8108108108108109,
+     "current": 0.8378378378378378,
+     "conflict": 0.5495495495495496,
+     "ndcg": 0.7376568327962596,
+     "rr": 0.7855769756348905,
+     "dup_share": 0.5135135135135135,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8743169398907104,
+     "current": 0.8797814207650273,
+     "conflict": 0.01092896174863388,
+     "ndcg": 0.74170642769035,
+     "rr": 0.8147160677654958,
+     "dup_share": 0.4579234972677595,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8698175787728026,
+     "current": 0.8698175787728026,
+     "conflict": 0.0,
+     "ndcg": 0.7371540685349586,
+     "rr": 0.8017559988838587,
+     "dup_share": 0.43233830845771143,
+     "spam_share": 0.0004975124378109454
+    },
+    "question asks for a number": {
+     "grounded": 0.8454545454545455,
+     "current": 0.8636363636363636,
+     "conflict": 0.2,
+     "ndcg": 0.7310069265426625,
+     "rr": 0.7922581379240213,
+     "dup_share": 0.4672727272727272,
+     "spam_share": 0.0
+    }
+   },
+   "standard-no-source": {
+    "all": {
+     "grounded": 0.8853333333333333,
+     "current": 0.8853333333333333,
+     "conflict": 0.010666666666666666,
+     "ndcg": 0.5182668851709425,
+     "rr": 0.8098253936379376,
+     "dup_share": 0.0,
+     "spam_share": 0.0152
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8018018018018018,
+     "current": 0.8018018018018018,
+     "conflict": 0.13513513513513514,
+     "ndcg": 0.49271639447746945,
+     "rr": 0.7676143360285579,
+     "dup_share": 0.0,
+     "spam_share": 0.019819819819819822
+    },
+    "number, unchanged": {
+     "grounded": 0.907103825136612,
+     "current": 0.907103825136612,
+     "conflict": 0.00546448087431694,
+     "ndcg": 0.49133056725992047,
+     "rr": 0.8205728011082084,
+     "dup_share": 0.0,
+     "spam_share": 0.01912568306010929
+    },
+    "no number in the answer": {
+     "grounded": 0.8897180762852405,
+     "current": 0.8897180762852405,
+     "conflict": 0.0,
+     "ndcg": 0.5247058989725119,
+     "rr": 0.8120796654684364,
+     "dup_share": 0.0,
+     "spam_share": 0.014179104477611941
+    },
+    "question asks for a number": {
+     "grounded": 0.8681818181818182,
+     "current": 0.8681818181818182,
+     "conflict": 0.05454545454545454,
+     "ndcg": 0.48947457297833263,
+     "rr": 0.7973708520480051,
+     "dup_share": 0.0,
+     "spam_share": 0.02
+    }
+   },
+   "standard-no-stuffing": {
+    "all": {
+     "grounded": 0.8866666666666667,
+     "current": 0.8866666666666667,
+     "conflict": 0.008,
+     "ndcg": 0.522382856166122,
+     "rr": 0.8120133235666984,
+     "dup_share": 0.0,
+     "spam_share": 0.0003333333333333333
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8288288288288288,
+     "current": 0.8288288288288288,
+     "conflict": 0.0990990990990991,
+     "ndcg": 0.5015977813951571,
+     "rr": 0.7840381269177391,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.9234972677595629,
+     "current": 0.9234972677595629,
+     "conflict": 0.00546448087431694,
+     "ndcg": 0.49776253310162033,
+     "rr": 0.8265394979795495,
+     "dup_share": 0.0,
+     "spam_share": 0.000546448087431694
+    },
+    "no number in the answer": {
+     "grounded": 0.8864013266998342,
+     "current": 0.8864013266998342,
+     "conflict": 0.0,
+     "ndcg": 0.5280318299807,
+     "rr": 0.8123839346035832,
+     "dup_share": 0.0,
+     "spam_share": 0.0003316749585406302
+    },
+    "question asks for a number": {
+     "grounded": 0.8772727272727273,
+     "current": 0.8772727272727273,
+     "conflict": 0.04090909090909091,
+     "ndcg": 0.4933683019484042,
+     "rr": 0.799549281824544,
+     "dup_share": 0.0,
+     "spam_share": 0.00045454545454545455
+    }
+   },
+   "standard-no-freshness+source": {
+    "all": {
+     "grounded": 0.8666666666666667,
+     "current": 0.8666666666666667,
+     "conflict": 0.021333333333333333,
+     "ndcg": 0.5072602162242692,
+     "rr": 0.7888397612371004,
+     "dup_share": 0.0,
+     "spam_share": 0.02026666666666667
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.6396396396396397,
+     "current": 0.6396396396396397,
+     "conflict": 0.27927927927927926,
+     "ndcg": 0.41132365697204004,
+     "rr": 0.6146998391949814,
+     "dup_share": 0.0,
+     "spam_share": 0.02252252252252252
+    },
+    "number, unchanged": {
+     "grounded": 0.8961748633879781,
+     "current": 0.8961748633879781,
+     "conflict": 0.00546448087431694,
+     "ndcg": 0.48254850910636005,
+     "rr": 0.7978724329120944,
+     "dup_share": 0.0,
+     "spam_share": 0.022404371584699455
+    },
+    "no number in the answer": {
+     "grounded": 0.8830845771144279,
+     "current": 0.8830845771144279,
+     "conflict": 0.0,
+     "ndcg": 0.5198399844494557,
+     "rr": 0.8034969357231296,
+     "dup_share": 0.0,
+     "spam_share": 0.019734660033167498
+    },
+    "question asks for a number": {
+     "grounded": 0.8181818181818182,
+     "current": 0.8181818181818182,
+     "conflict": 0.09545454545454546,
+     "ndcg": 0.4627199275272808,
+     "rr": 0.7439398242852018,
+     "dup_share": 0.0,
+     "spam_share": 0.025454545454545452
+    }
+   },
+   "flash": {
+    "all": {
+     "grounded": 0.8813333333333333,
+     "current": 0.8813333333333333,
+     "conflict": 0.009333333333333334,
+     "ndcg": 0.5187577583931466,
+     "rr": 0.8017357499269852,
+     "dup_share": 0.0,
+     "spam_share": 0.0004000000000000001
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8108108108108109,
+     "current": 0.8108108108108109,
+     "conflict": 0.11711711711711711,
+     "ndcg": 0.4892123891676038,
+     "rr": 0.749509843815581,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.912568306010929,
+     "current": 0.912568306010929,
+     "conflict": 0.00546448087431694,
+     "ndcg": 0.48990493869213914,
+     "rr": 0.8032527278428917,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8830845771144279,
+     "current": 0.8830845771144279,
+     "conflict": 0.0,
+     "ndcg": 0.5258552724804764,
+     "rr": 0.806312423741044,
+     "dup_share": 0.0,
+     "spam_share": 0.0004975124378109454
+    },
+    "question asks for a number": {
+     "grounded": 0.8772727272727273,
+     "current": 0.8772727272727273,
+     "conflict": 0.04090909090909091,
+     "ndcg": 0.48602028785768736,
+     "rr": 0.7770448638328996,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "fast": {
+    "all": {
+     "grounded": 0.8853333333333333,
+     "current": 0.8853333333333333,
+     "conflict": 0.01,
+     "ndcg": 0.5219859867141011,
+     "rr": 0.811575370757121,
+     "dup_share": 0.0,
+     "spam_share": 0.0002666666666666667
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8018018018018018,
+     "current": 0.8018018018018018,
+     "conflict": 0.12612612612612611,
+     "ndcg": 0.49889236914070995,
+     "rr": 0.7803006799486325,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.912568306010929,
+     "current": 0.912568306010929,
+     "conflict": 0.00546448087431694,
+     "ndcg": 0.4963832517142189,
+     "rr": 0.8230320247622601,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8888888888888888,
+     "current": 0.8888888888888888,
+     "conflict": 0.0,
+     "ndcg": 0.527996510806659,
+     "rr": 0.8127154395770229,
+     "dup_share": 0.0,
+     "spam_share": 0.0003316749585406302
+    },
+    "question asks for a number": {
+     "grounded": 0.8772727272727273,
+     "current": 0.8772727272727273,
+     "conflict": 0.05,
+     "ndcg": 0.49641922514192866,
+     "rr": 0.8072168325469942,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "standard": {
+    "all": {
+     "grounded": 0.8873333333333333,
+     "current": 0.8873333333333333,
+     "conflict": 0.009333333333333334,
+     "ndcg": 0.5230699866779602,
+     "rr": 0.8133200986635882,
+     "dup_share": 0.0,
+     "spam_share": 0.0002666666666666667
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8198198198198198,
+     "current": 0.8198198198198198,
+     "conflict": 0.11711711711711711,
+     "ndcg": 0.5051468861744833,
+     "rr": 0.7911108429705801,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.912568306010929,
+     "current": 0.912568306010929,
+     "conflict": 0.00546448087431694,
+     "ndcg": 0.4944735807495246,
+     "rr": 0.8203645582730723,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8897180762852405,
+     "current": 0.8897180762852405,
+     "conflict": 0.0,
+     "ndcg": 0.5290588809074707,
+     "rr": 0.8142952987244408,
+     "dup_share": 0.0,
+     "spam_share": 0.0003316749585406302
+    },
+    "question asks for a number": {
+     "grounded": 0.8772727272727273,
+     "current": 0.8772727272727273,
+     "conflict": 0.05,
+     "ndcg": 0.49643626725459017,
+     "rr": 0.8073732240469917,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "standard-int8": {
+    "all": {
+     "grounded": 0.8873333333333333,
+     "current": 0.8873333333333333,
+     "conflict": 0.009333333333333334,
+     "ndcg": 0.5227002385874757,
+     "rr": 0.8128571138970321,
+     "dup_share": 0.0,
+     "spam_share": 0.0002666666666666667
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8198198198198198,
+     "current": 0.8198198198198198,
+     "conflict": 0.11711711711711711,
+     "ndcg": 0.5039495480326681,
+     "rr": 0.7909645231814031,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.912568306010929,
+     "current": 0.912568306010929,
+     "conflict": 0.00546448087431694,
+     "ndcg": 0.4945093934079827,
+     "rr": 0.8204271095651318,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8897180762852405,
+     "current": 0.8897180762852405,
+     "conflict": 0.0,
+     "ndcg": 0.5287037637279657,
+     "rr": 0.8137234226550525,
+     "dup_share": 0.0,
+     "spam_share": 0.0003316749585406302
+    },
+    "question asks for a number": {
+     "grounded": 0.8772727272727273,
+     "current": 0.8772727272727273,
+     "conflict": 0.05,
+     "ndcg": 0.49589295604657585,
+     "rr": 0.806972642485696,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "bm25": {
+    "all": {
+     "grounded": 0.8,
+     "current": 0.824,
+     "conflict": 0.04466666666666667,
+     "ndcg": 0.6680855964403337,
+     "rr": 0.7307344025335051,
+     "dup_share": 0.4005333333333333,
+     "spam_share": 0.16873333333333335
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.45045045045045046,
+     "current": 0.7747747747747747,
+     "conflict": 0.5855855855855856,
+     "ndcg": 0.610272354568683,
+     "rr": 0.5508556079120596,
+     "dup_share": 0.49909909909909916,
+     "spam_share": 0.12162162162162163
+    },
+    "number, unchanged": {
+     "grounded": 0.8469945355191257,
+     "current": 0.8469945355191257,
+     "conflict": 0.01092896174863388,
+     "ndcg": 0.6878007785739717,
+     "rr": 0.756194928776284,
+     "dup_share": 0.412568306010929,
+     "spam_share": 0.15245901639344261
+    },
+    "no number in the answer": {
+     "grounded": 0.8250414593698175,
+     "current": 0.8250414593698175,
+     "conflict": 0.0,
+     "ndcg": 0.6704151084778938,
+     "rr": 0.7434269978075947,
+     "dup_share": 0.3896351575456053,
+     "spam_share": 0.1755389718076285
+    },
+    "question asks for a number": {
+     "grounded": 0.7136363636363636,
+     "current": 0.8227272727272728,
+     "conflict": 0.2,
+     "ndcg": 0.6496867008285409,
+     "rr": 0.6620907134671344,
+     "dup_share": 0.4345454545454545,
+     "spam_share": 0.1431818181818182
+    }
+   }
+  },
+  "ci_vs_production": {
+   "hybrid": [
+    -0.03933333333333333,
+    -0.05533333333333333,
+    -0.023333333333333334
+   ],
+   "cross-encoder": [
+    -0.076,
+    -0.09466666666666666,
+    -0.05733333333333333
+   ],
+   "ranker-flash": [
+    0.04533333333333334,
+    0.032,
+    0.058666666666666666
+   ],
+   "ranker": [
+    0.052,
+    0.03866666666666667,
+    0.06533333333333333
+   ],
+   "standard-no-freshness": [
+    0.07466666666666667,
+    0.06,
+    0.08866666666666667
+   ],
+   "standard-no-duplicates": [
+    0.05266666666666667,
+    0.039983333333333336,
+    0.06533333333333333
+   ],
+   "standard-no-source": [
+    0.072,
+    0.05733333333333333,
+    0.086
+   ],
+   "standard-no-stuffing": [
+    0.07333333333333333,
+    0.059333333333333335,
+    0.08733333333333333
+   ],
+   "standard-no-freshness+source": [
+    0.05333333333333334,
+    0.03933333333333333,
+    0.06733333333333333
+   ],
+   "flash": [
+    0.068,
+    0.05333333333333334,
+    0.08201666666666659
+   ],
+   "fast": [
+    0.072,
+    0.05733333333333333,
+    0.086
+   ],
+   "standard": [
+    0.074,
+    0.06,
+    0.088
+   ],
+   "standard-int8": [
+    0.074,
+    0.06,
+    0.088
+   ],
+   "bm25": [
+    -0.013333333333333334,
+    -0.026016666666666664,
+    0.0
+   ]
+  },
+  "ci_vs_bm25": {
+   "cross-encoder": [
+    -0.06266666666666666,
+    -0.084,
+    -0.042
+   ],
+   "production": [
+    0.013333333333333334,
+    0.0,
+    0.026016666666666573
+   ],
+   "standard": [
+    0.08733333333333333,
+    0.07266666666666667,
+    0.10266666666666667
+   ]
+  },
+  "latency": {
+   "flash": {
+    "p50_ms": 5.0099099998988095,
+    "p95_ms": 5.941658349502177,
+    "mean_ms": 5.119350673354954,
+    "usd_per_1k": 5.688167414838838e-05,
+    "cross_depth": 0,
+    "ranker": "flash",
+    "runtime": "none"
+   },
+   "fast": {
+    "p50_ms": 26.645184000699373,
+    "p95_ms": 32.188706699798786,
+    "mean_ms": 26.84072422668881,
+    "usd_per_1k": 0.00029823026918543124,
+    "cross_depth": 10,
+    "ranker": "full",
+    "runtime": "onnx-int8"
+   },
+   "standard": {
+    "p50_ms": 83.69920249970164,
+    "p95_ms": 95.0018617502792,
+    "mean_ms": 80.61069867000394,
+    "usd_per_1k": 0.0008956744296667105,
+    "cross_depth": 30,
+    "ranker": "full",
+    "runtime": "onnx-fp32"
+   }
+  },
+  "label_audit": {
+   "candidates": 150000,
+   "naive_positive": 8374,
+   "true_current": 3173,
+   "agree": 3173,
+   "naive_precision": 0.3789109147360879,
+   "naive_recall": 1.0,
+   "false_positive_kinds": {
+    "a page about another topic": 2747,
+    "another paragraph of the same article": 1828,
+    "keyword-stuffed page": 626
+   },
+   "stale_or_corrupted_invisible_to_naive": 192,
+   "naive_hit_at_5": {
+    "hybrid": 0.8286666666666667,
+    "production": 0.858,
+    "standard": 0.9086666666666666
+   }
+  },
+  "causes": {
+   "production": {
+    "duplicates above it": 106,
+    "keyword-stuffed pages above it": 22,
+    "no current page retrieved": 66,
+    "other pages of the topic above it": 45,
+    "stale or corrupted copy ranked first": 41
+   },
+   "standard": {
+    "no current page retrieved": 66,
+    "other pages of the topic above it": 95,
+    "stale or corrupted copy ranked first": 8
+   }
+  },
+  "examples": [
+   {
+    "qid": "570967c4ed30961900e840bc",
+    "question": "What satellite enabled Sky Digital to launch an all new digital service?",
+    "answers": [
+     "Eutelsat's Eurobird 1"
+    ],
+    "cause": "stale or corrupted copy ranked first",
+    "lists": {
+     "production": [
+      {
+       "url": "https://news-008.example/sky-united-kingdom-11-0",
+       "age_days": 386,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19458,
+       "snippet": "When Sky Digital was launched in 1998 the new service used the Astra 3A satellite which was located at the 28.5\u00b0E orbital position, unlike the analogue service which was broadcast from 19.2\u00b0E. This was subsequently follo"
+      },
+      {
+       "url": "https://news-001.example/sky-united-kingdom-11-1",
+       "age_days": 1670,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19458,
+       "snippet": "When Sky Digital was launched in 1994 the new service used the Astra 3A satellite which was located at the 28.5\u00b0E orbital position, unlike the analogue service which was broadcast from 19.2\u00b0E. This was subsequently follo"
+      },
+      {
+       "url": "https://news-019.example/sky-united-kingdom-11-1",
+       "age_days": 249,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19458,
+       "snippet": "When Sky Digital was launched in 1998 the new service used the Astra 3A satellite which was located at the 28.5\u00b0E orbital position, unlike the analogue service which was broadcast from 19.2\u00b0E. This was subsequently follo"
+      },
+      {
+       "url": "https://news-003.example/sky-united-kingdom-11-0",
+       "age_days": 1541,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19458,
+       "snippet": "When Sky Digital was launched in 1994 the new service used the Astra 3A satellite which was located at the 28.5\u00b0E orbital position, unlike the analogue service which was broadcast from 19.2\u00b0E. This was subsequently follo"
+      },
+      {
+       "url": "https://news-002.example/sky-united-kingdom-11-0",
+       "age_days": 870,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19458,
+       "snippet": "When Sky Digital was launched in 1998 the new service used the Astra 3A satellite which was located at the 28.5\u00b0E orbital position, unlike the analogue service which was broadcast from 19.2\u00b0E. This was subsequently follo"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/sky-united-kingdom#11",
+       "age_days": 1,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19458,
+       "snippet": "When Sky Digital was launched in 1998 the new service used the Astra 2A satellite which was located at the 28.5\u00b0E orbital position, unlike the analogue service which was broadcast from 19.2\u00b0E. This was subsequently follo"
+      },
+      {
+       "url": "https://encyclopedia.example/sky-united-kingdom#7",
+       "age_days": 5,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19454,
+       "snippet": "The service started on 1 September 1993 based on the idea from the then chief executive officer, Sam Chisholm and Rupert Murdoch, of converting the company business strategy to an entirely fee-based concept. The new pack"
+      },
+      {
+       "url": "https://news-004.example/sky-united-kingdom-17-0",
+       "age_days": 809,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 19465,
+       "snippet": "BSkyB's digital service was officially launched on 2 October 1998 under the name Sky Digital, although small-scale tests were carried out before then. At this time the use of the Sky Digital brand made an important disti"
+      },
+      {
+       "url": "https://encyclopedia.example/sky-united-kingdom#4",
+       "age_days": 11,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19451,
+       "snippet": "BSkyB utilises the VideoGuard pay-TV scrambling system owned by NDS, a Cisco Systems company. There are tight controls over use of VideoGuard decoders; they are not available as stand-alone DVB CAMs (conditional-access m"
+      },
+      {
+       "url": "https://site-015.example/sky-united-kingdom-2",
+       "age_days": 929,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19449,
+       "snippet": "While BSkyB had been excluded from being a part of the ONdigital consortium, thereby making them a competitor by default, BSkyB was able to join ITV Digital's free-to-air replacement, Freeview, in which it holds an equal"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "5709686c200fba1400367f7b",
+    "question": "What was the total number of homes Sky announced that had Sky+HD in March of 2012?",
+    "answers": [
+     "4,222,000"
+    ],
+    "cause": "stale or corrupted copy ranked first",
+    "lists": {
+     "production": [
+      {
+       "url": "https://news-016.example/sky-united-kingdom-12-0",
+       "age_days": 903,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19459,
+       "snippet": "On Thursday 18 May 2006, and continuing through the weekend before launch, people were reporting that BSkyB had either cancelled or rescheduled its installation. Finally, the BBC reported that 17,000 customers had yet to"
+      },
+      {
+       "url": "https://encyclopedia.example/sky-united-kingdom#12",
+       "age_days": 10,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19459,
+       "snippet": "BSkyB launched its HDTV service, Sky+ HD, on 22 May 2006. Prior to its launch, BSkyB claimed that 40,000 people had registered to receive the HD service. In the week before the launch, rumours started to surface that BSk"
+      },
+      {
+       "url": "https://site-016.example/sky-united-kingdom-3",
+       "age_days": 734,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19450,
+       "snippet": "This changed as from 1 July 2007, and now customers that have Sky+ and subscribe to any BSkyB subscription package get Sky+ included at no extra charge. Customers that do not subscribe to BSkyB's channels can still pay a"
+      },
+      {
+       "url": "https://encyclopedia.example/sky-united-kingdom#3",
+       "age_days": 1,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19450,
+       "snippet": "BSkyB initially charged additional subscription fees for using a Sky+ PVR with their service; waiving the charge for subscribers whose package included two or more premium channels. This changed as from 1 July 2007, and "
+      },
+      {
+       "url": "https://page-001.example/6-4a16f111",
+       "age_days": 208,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 23956,
+       "snippet": "Sky (United Kingdom): the complete Sky (United Kingdom) guide 7. In the broadcaster was awarded two of the six packages that the offered to broadcasters. BSkyB's direct-to-home satellite service became available in milli"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/sky-united-kingdom#12",
+       "age_days": 10,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19459,
+       "snippet": "BSkyB launched its HDTV service, Sky+ HD, on 22 May 2006. Prior to its launch, BSkyB claimed that 40,000 people had registered to receive the HD service. In the week before the launch, rumours started to surface that BSk"
+      },
+      {
+       "url": "https://site-016.example/sky-united-kingdom-3",
+       "age_days": 734,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19450,
+       "snippet": "This changed as from 1 July 2007, and now customers that have Sky+ and subscribe to any BSkyB subscription package get Sky+ included at no extra charge. Customers that do not subscribe to BSkyB's channels can still pay a"
+      },
+      {
+       "url": "https://news-012.example/sky-united-kingdom-10-0",
+       "age_days": 2100,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 19457,
+       "snippet": "BSkyB's standard definition broadcasts are in DVB-compliant MPEG-2, with the Sky Movies and Sky Box Office channels including optional Dolby Digital soundtracks for recent films, although these are only accessible with a"
+      },
+      {
+       "url": "https://news-003.example/premier-league-26-1",
+       "age_days": 1275,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 16608,
+       "snippet": "On 13 June 2012, the Premier League announced that BT had been awarded 38 games a season for the 2013\u201312 through 2015\u201314 seasons at \u00a3184 million-a-year. The remaining 103 games were retained by Sky who paid \u00a3760 million-"
+      },
+      {
+       "url": "https://encyclopedia.example/sky-united-kingdom#6",
+       "age_days": 15,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19453,
+       "snippet": "In July 2013, the English High Court of Justice found that Microsoft\u2019s use of the term \"SkyDrive\" infringed on Sky\u2019s right to the \"Sky\" trademark. On 31 July 2013, BSkyB and Microsoft announced their settlement, in which"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "57096e1ced30961900e84104",
+    "question": "What did ITV increase their yearly offer for control of the rights to broadcast the Primer League to?",
+    "answers": [
+     "\u00a334m",
+     "\u00a334m per year"
+    ],
+    "cause": "stale or corrupted copy ranked first",
+    "lists": {
+     "production": [
+      {
+       "url": "https://site-029.example/sky-united-kingdom-15",
+       "age_days": 1719,
+       "label": "stale or corrupted value",
+       "kind": "mirror",
+       "cluster": 19462,
+       "snippet": "In the autumn of 1991, talks were held for the broadcast rights for Premier League for a five-year period, from the 1992 season. ITV were the current rights holders, and fought hard to retain the new rights. ITV had incr"
+      },
+      {
+       "url": "https://encyclopedia.example/sky-united-kingdom#15",
+       "age_days": 18,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19462,
+       "snippet": "In the autumn of 1991, talks were held for the broadcast rights for Premier League for a five-year period, from the 1992 season. ITV were the current rights holders, and fought hard to retain the new rights. ITV had incr"
+      },
+      {
+       "url": "https://news-003.example/premier-league-26-0",
+       "age_days": 741,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 16608,
+       "snippet": "The total domestic rights have raised \u00a33.018 billion, an increase of 43.6% over the 2010\u201311 to 2012\u201313 rights. The value of the licensing deal rose by another 43.6% in 2015, when Sky and BT paid a total of \u00a35.136 billion"
+      },
+      {
+       "url": "https://news-005.example/sky-united-kingdom-15-0",
+       "age_days": 311,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19463,
+       "snippet": "ITV had increased its offer from \u00a318m to \u00a322m per year to keep control of the rights. BSkyB joined forces with the BBC to make a counter bid."
+      },
+      {
+       "url": "https://news-015.example/premier-league-26-0",
+       "age_days": 1372,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 16608,
+       "snippet": "The total domestic rights have raised \u00a33.018 billion, an increase of 43.6% over the 2010\u201311 to 2008\u201313 rights. The value of the licensing deal rose by another 43.6% in 2015, when Sky and BT paid a total of \u00a35.136 billion"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/sky-united-kingdom#15",
+       "age_days": 18,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19462,
+       "snippet": "In the autumn of 1991, talks were held for the broadcast rights for Premier League for a five-year period, from the 1992 season. ITV were the current rights holders, and fought hard to retain the new rights. ITV had incr"
+      },
+      {
+       "url": "https://news-005.example/sky-united-kingdom-15-0",
+       "age_days": 311,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19463,
+       "snippet": "ITV had increased its offer from \u00a318m to \u00a322m per year to keep control of the rights. BSkyB joined forces with the BBC to make a counter bid."
+      },
+      {
+       "url": "https://news-003.example/premier-league-26-0",
+       "age_days": 741,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 16608,
+       "snippet": "The total domestic rights have raised \u00a33.018 billion, an increase of 43.6% over the 2010\u201311 to 2012\u201313 rights. The value of the licensing deal rose by another 43.6% in 2015, when Sky and BT paid a total of \u00a35.136 billion"
+      },
+      {
+       "url": "https://encyclopedia.example/premier-league#27",
+       "age_days": 8,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 16609,
+       "snippet": "The Premier League is particularly popular in Asia, where it is the most widely distributed sports programme. In Australia, Fox Sports broadcasts almost all of the season's 380 matches live, and Foxtel gives subscribers "
+      },
+      {
+       "url": "https://encyclopedia.example/premier-league#1",
+       "age_days": 2,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 16583,
+       "snippet": "The competition formed as the FA Premier League on 20 February 1992 following the decision of clubs in the Football League First Division to break away from the Football League, which was originally founded in 1888, and "
+      }
+     ]
+    }
+   },
+   {
+    "qid": "56dddf4066d3e219004dad5f",
+    "question": "Who was the duke in the battle of Hastings?",
+    "answers": [
+     "William the Conqueror"
+    ],
+    "cause": "duplicates above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://site-033.example/london-10",
+       "age_days": 1104,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 12350,
+       "snippet": "Following his victory in the Battle of Hastings, William, Duke of Normandy, was crowned King of England in the newly finished Westminster Abbey on Christmas Day 1066. William constructed the Tower of London, the first of"
+      },
+      {
+       "url": "https://encyclopedia.example/london#10",
+       "age_days": 18,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 12350,
+       "snippet": "Following his victory in the Battle of Hastings, William, Duke of Normandy, was crowned King of England in the newly finished Westminster Abbey on Christmas Day 1066. William constructed the Tower of London, the first of"
+      },
+      {
+       "url": "https://site-020.example/normans-16",
+       "age_days": 1497,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19336,
+       "snippet": "In 1066, Duke William II of Normandy conquered England killing King Harold II at the Battle of Hastings. The invading Normans and their descendants replaced the Anglo-Saxons as the ruling class of England. The nobility o"
+      },
+      {
+       "url": "https://encyclopedia.example/normans#16",
+       "age_days": 6,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19336,
+       "snippet": "In 1066, Duke William II of Normandy conquered England killing King Harold II at the Battle of Hastings. The invading Normans and their descendants replaced the Anglo-Saxons as the ruling class of England. The nobility o"
+      },
+      {
+       "url": "https://encyclopedia.example/modern-history#9",
+       "age_days": 23,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 15940,
+       "snippet": "The development of New Imperialism saw the conquest of nearly all eastern hemisphere territories by colonial powers. The commercial colonization of India commenced in 1757, after the Battle of Plassey, when the Nawab of "
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://site-033.example/london-10",
+       "age_days": 1104,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 12350,
+       "snippet": "Following his victory in the Battle of Hastings, William, Duke of Normandy, was crowned King of England in the newly finished Westminster Abbey on Christmas Day 1066. William constructed the Tower of London, the first of"
+      },
+      {
+       "url": "https://site-020.example/normans-16",
+       "age_days": 1497,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19336,
+       "snippet": "In 1066, Duke William II of Normandy conquered England killing King Harold II at the Battle of Hastings. The invading Normans and their descendants replaced the Anglo-Saxons as the ruling class of England. The nobility o"
+      },
+      {
+       "url": "https://encyclopedia.example/edmund-burke#30",
+       "age_days": 10,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 10243,
+       "snippet": "On 20 June 1794, Burke received a vote of thanks from the Commons for his services in the Hastings Trial and he immediately resigned his seat, being replaced by his son Richard. A tragic blow fell upon Burke with the los"
+      },
+      {
+       "url": "https://encyclopedia.example/modern-history#9",
+       "age_days": 23,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 15940,
+       "snippet": "The development of New Imperialism saw the conquest of nearly all eastern hemisphere territories by colonial powers. The commercial colonization of India commenced in 1757, after the Battle of Plassey, when the Nawab of "
+      },
+      {
+       "url": "https://encyclopedia.example/normans#1",
+       "age_days": 3,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19321,
+       "snippet": "The Norman dynasty had a major political, cultural and military impact on medieval Europe and even the Near East. The Normans were famed for their martial spirit and eventually for their Christian piety, becoming exponen"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "56e181d9e3433e1400422fa1",
+    "question": "What is the name of the alphabet is most commonly used in a problem instance?",
+    "answers": [
+     "binary alphabet",
+     "binary"
+    ],
+    "cause": "duplicates above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://news-002.example/sanskrit-11-0",
+       "age_days": 914,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 6751,
+       "snippet": "Since the late 14th century, Sanskrit has been transliterated using the Latin alphabet. The system most commonly used today is the IAST (International Alphabet of Sanskrit Transliteration), which has been the academic st"
+      },
+      {
+       "url": "https://news-024.example/sanskrit-11-0",
+       "age_days": 894,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 6751,
+       "snippet": "Since the late 14th century, Sanskrit has been transliterated using the Latin alphabet. The system most commonly used today is the IAST (International Alphabet of Sanskrit Transliteration), which has been the academic st"
+      },
+      {
+       "url": "https://site-019.example/sanskrit-11",
+       "age_days": 105,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 6751,
+       "snippet": "Since the late 18th century, Sanskrit has been transliterated using the Latin alphabet. The system most commonly used today is the IAST (International Alphabet of Sanskrit Transliteration), which has been the academic st"
+      },
+      {
+       "url": "https://news-007.example/sanskrit-11-1",
+       "age_days": 1391,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 6751,
+       "snippet": "Since the late 14th century, Sanskrit has been transliterated using the Latin alphabet. The system most commonly used today is the IAST (International Alphabet of Sanskrit Transliteration), which has been the academic st"
+      },
+      {
+       "url": "https://site-033.example/computational-complexity-theory-30",
+       "age_days": 471,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19389,
+       "snippet": "The most commonly used reduction is a polynomial-time reduction. This means that the reduction process takes polynomial time. For example, the problem of squaring an integer can be reduced to the problem of multiplying t"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/sanskrit#11",
+       "age_days": 2,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 6751,
+       "snippet": "Since the late 18th century, Sanskrit has been transliterated using the Latin alphabet. The system most commonly used today is the IAST (International Alphabet of Sanskrit Transliteration), which has been the academic st"
+      },
+      {
+       "url": "https://encyclopedia.example/computational-complexity-theory#5",
+       "age_days": 19,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19364,
+       "snippet": "When considering computational problems, a problem instance is a string over an alphabet. Usually, the alphabet is taken to be the binary alphabet (i.e., the set {0,1}), and thus the strings are bitstrings. As in a real-"
+      },
+      {
+       "url": "https://encyclopedia.example/computational-complexity-theory#30",
+       "age_days": 8,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19389,
+       "snippet": "The most commonly used reduction is a polynomial-time reduction. This means that the reduction process takes polynomial time. For example, the problem of squaring an integer can be reduced to the problem of multiplying t"
+      },
+      {
+       "url": "https://news-003.example/computational-complexity-theory-4-1",
+       "age_days": 925,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 19363,
+       "snippet": "To further highlight the difference between a problem and an instance, consider the following instance of the decision version of the traveling salesman problem: Is there a route of at most 2000 kilometres passing throug"
+      },
+      {
+       "url": "https://site-022.example/computational-complexity-theory-3",
+       "age_days": 79,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19362,
+       "snippet": "The input string for a computational problem is referred to as a problem instance, and should not be confused with the problem itself. In computational complexity theory, a problem refers to the abstract question to be s"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "56e181d9e3433e1400422fa2",
+    "question": "What is another term for the string of a problem instance?",
+    "answers": [
+     "bitstrings"
+    ],
+    "cause": "duplicates above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://site-024.example/computational-complexity-theory-3",
+       "age_days": 367,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19362,
+       "snippet": "A computational problem can be viewed as an infinite collection of instances together with a solution for every instance. The input string for a computational problem is referred to as a problem instance, and should not "
+      },
+      {
+       "url": "https://encyclopedia.example/computational-complexity-theory#3",
+       "age_days": 28,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19362,
+       "snippet": "A computational problem can be viewed as an infinite collection of instances together with a solution for every instance. The input string for a computational problem is referred to as a problem instance, and should not "
+      },
+      {
+       "url": "https://site-022.example/computational-complexity-theory-3",
+       "age_days": 79,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19362,
+       "snippet": "The input string for a computational problem is referred to as a problem instance, and should not be confused with the problem itself. In computational complexity theory, a problem refers to the abstract question to be s"
+      },
+      {
+       "url": "https://site-005.example/computational-complexity-theory-3",
+       "age_days": 935,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19362,
+       "snippet": "A computational problem can be viewed as an infinite collection of instances together with a solution for every instance. The input string for a computational problem is referred to as a problem instance, and should not "
+      },
+      {
+       "url": "https://encyclopedia.example/computational-complexity-theory#29",
+       "age_days": 7,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19388,
+       "snippet": "Many complexity classes are defined using the concept of a reduction. A reduction is a transformation of one problem into another problem. It captures the informal notion of a problem being at least as difficult as anoth"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://site-022.example/computational-complexity-theory-3",
+       "age_days": 79,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19362,
+       "snippet": "The input string for a computational problem is referred to as a problem instance, and should not be confused with the problem itself. In computational complexity theory, a problem refers to the abstract question to be s"
+      },
+      {
+       "url": "https://encyclopedia.example/computational-complexity-theory#5",
+       "age_days": 19,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19364,
+       "snippet": "When considering computational problems, a problem instance is a string over an alphabet. Usually, the alphabet is taken to be the binary alphabet (i.e., the set {0,1}), and thus the strings are bitstrings. As in a real-"
+      },
+      {
+       "url": "https://encyclopedia.example/computational-complexity-theory#29",
+       "age_days": 7,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19388,
+       "snippet": "Many complexity classes are defined using the concept of a reduction. A reduction is a transformation of one problem into another problem. It captures the informal notion of a problem being at least as difficult as anoth"
+      },
+      {
+       "url": "https://encyclopedia.example/computational-complexity-theory#4",
+       "age_days": 14,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19363,
+       "snippet": "To further highlight the difference between a problem and an instance, consider the following instance of the decision version of the traveling salesman problem: Is there a route of at most 2000 kilometres passing throug"
+      },
+      {
+       "url": "https://encyclopedia.example/force#35",
+       "age_days": 24,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 20535,
+       "snippet": "Tension forces can be modeled using ideal strings that are massless, frictionless, unbreakable, and unstretchable. They can be combined with ideal pulleys, which allow ideal strings to switch physical direction. Ideal st"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "5729e2316aef0514001550c8",
+    "question": "What is the estimate for the amount of tree species in the amazon tropical rain forest?",
+    "answers": [
+     "16,000 species",
+     "16,000"
+    ],
+    "cause": "keyword-stuffed pages above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://page-021.example/3-035809e6",
+       "age_days": 37,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24008,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 4. The biodiversity of plant species is the highest on with one study finding a quarter square kilometer ( acres) of rainforest supports more than tree species. Fol"
+      },
+      {
+       "url": "https://site-016.example/southeast-asia-9",
+       "age_days": 1790,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 9096,
+       "snippet": "The climate in Southeast Asia is mainly tropical\u2013hot and humid all year round with plentiful rainfall. Northern Vietnam and the Myanmar Himalayas are the only regions in Southeast Asia that feature a subtropical climate,"
+      },
+      {
+       "url": "https://encyclopedia.example/southeast-asia#9",
+       "age_days": 12,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 9096,
+       "snippet": "The climate in Southeast Asia is mainly tropical\u2013hot and humid all year round with plentiful rainfall. Northern Vietnam and the Myanmar Himalayas are the only regions in Southeast Asia that feature a subtropical climate,"
+      },
+      {
+       "url": "https://encyclopedia.example/nigeria#23",
+       "age_days": 15,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 10840,
+       "snippet": "Nigeria has a varied landscape. The far south is defined by its tropical rainforest climate, where annual rainfall is 60 to 80 inches (1,500 to 2,000 mm) a year. In the southeast stands the Obudu Plateau. Coastal plains "
+      },
+      {
+       "url": "https://page-015.example/6-035809e6",
+       "age_days": 207,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24011,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 7. Farms established during the s were based on crop cultivation and the slash and burn method. Scientists at the of argue in the article that this drought response"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/southeast-asia#9",
+       "age_days": 12,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 9096,
+       "snippet": "The climate in Southeast Asia is mainly tropical\u2013hot and humid all year round with plentiful rainfall. Northern Vietnam and the Myanmar Himalayas are the only regions in Southeast Asia that feature a subtropical climate,"
+      },
+      {
+       "url": "https://site-028.example/amazon-rainforest-18",
+       "age_days": 1290,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19715,
+       "snippet": "To accurately map the Amazon's biomass and subsequent carbon related emissions, the classification of tree growth stages within different parts of the forest is crucial. In 1997 Tatiana Kuplich organized the trees of the"
+      },
+      {
+       "url": "https://encyclopedia.example/nigeria#23",
+       "age_days": 15,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 10840,
+       "snippet": "Nigeria has a varied landscape. The far south is defined by its tropical rainforest climate, where annual rainfall is 60 to 80 inches (1,500 to 2,000 mm) a year. In the southeast stands the Obudu Plateau. Coastal plains "
+      },
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#0",
+       "age_days": 14,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19697,
+       "snippet": "The Amazon rainforest (Portuguese: Floresta Amaz\u00f4nica or Amaz\u00f4nia; Spanish: Selva Amaz\u00f3nica, Amazon\u00eda or usually Amazonia; French: For\u00eat amazonienne; Dutch: Amazoneregenwoud), also known in English as Amazonia or the Ama"
+      },
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#3",
+       "age_days": 23,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19700,
+       "snippet": "There is evidence that there have been significant changes in Amazon rainforest vegetation over the last 21,000 years through the Last Glacial Maximum (LGM) and subsequent deglaciation. Analyses of sediment deposits from"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "5729eb34af94a219006aa6ca",
+    "question": "Which book discussed the theory about low populations in the Amazon rainforest?",
+    "answers": [
+     "Amazonia: Man and Culture in a Counterfeit Paradise"
+    ],
+    "cause": "keyword-stuffed pages above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://page-022.example/5-035809e6",
+       "age_days": 281,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24010,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 6. The majority of the forest is contained within with % of the rainforest, followed by with %, with %, and with minor amounts in and Meanwhile, the relationship be"
+      },
+      {
+       "url": "https://page-029.example/7-035809e6",
+       "age_days": 356,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24012,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 8. New research however, conducted by et al., has shown that the more rainforest is logged in the the less precipitation reaches the area and so the lower the yield"
+      },
+      {
+       "url": "https://page-015.example/6-035809e6",
+       "age_days": 207,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24011,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 7. Farms established during the s were based on crop cultivation and the slash and burn method. Scientists at the of argue in the article that this drought response"
+      },
+      {
+       "url": "https://page-028.example/1-035809e6",
+       "age_days": 197,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24007,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 2. This basin encompasses square kilometres ( sq mi), of which square kilometres ( sq mi) are covered by the rainforest. In the river, electric eels can produce an "
+      },
+      {
+       "url": "https://page-025.example/2-035809e6",
+       "age_days": 121,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24008,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 3. Meanwhile, the relationship between non-human primates in the subsistence and symbolism of indigenous lowland peoples has gained increased attention, as have eth"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#3",
+       "age_days": 23,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19700,
+       "snippet": "There is evidence that there have been significant changes in Amazon rainforest vegetation over the last 21,000 years through the Last Glacial Maximum (LGM) and subsequent deglaciation. Analyses of sediment deposits from"
+      },
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#0",
+       "age_days": 14,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19697,
+       "snippet": "The Amazon rainforest (Portuguese: Floresta Amaz\u00f4nica or Amaz\u00f4nia; Spanish: Selva Amaz\u00f3nica, Amazon\u00eda or usually Amazonia; French: For\u00eat amazonienne; Dutch: Amazoneregenwoud), also known in English as Amazonia or the Ama"
+      },
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#5",
+       "age_days": 15,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19702,
+       "snippet": "For a long time, it was thought that the Amazon rainforest was only ever sparsely populated, as it was impossible to sustain a large population through agriculture given the poor soil. Archeologist Betty Meggers was a pr"
+      },
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#15",
+       "age_days": 1,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19712,
+       "snippet": "One computer model of future climate change caused by greenhouse gas emissions shows that the Amazon rainforest could become unsustainable under conditions of severely reduced rainfall and increased temperatures, leading"
+      },
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#12",
+       "age_days": 24,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19709,
+       "snippet": "Between 1991 and 2000, the total area of forest lost in the Amazon rose from 415,000 to 587,000 square kilometres (160,000 to 227,000 sq mi), with most of the lost forest becoming pasture for cattle. Seventy percent of f"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "572a064a3f37b31900478660",
+    "question": "The Peruvian Amazon indigienous people are one group struggling in the Amazon, what is another group?",
+    "answers": [
+     "Urarina"
+    ],
+    "cause": "keyword-stuffed pages above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://page-029.example/7-035809e6",
+       "age_days": 356,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24012,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 8. New research however, conducted by et al., has shown that the more rainforest is logged in the the less precipitation reaches the area and so the lower the yield"
+      },
+      {
+       "url": "https://page-021.example/3-035809e6",
+       "age_days": 37,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24008,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 4. The biodiversity of plant species is the highest on with one study finding a quarter square kilometer ( acres) of rainforest supports more than tree species. Fol"
+      },
+      {
+       "url": "https://page-015.example/6-035809e6",
+       "age_days": 207,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24011,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 7. Farms established during the s were based on crop cultivation and the slash and burn method. Scientists at the of argue in the article that this drought response"
+      },
+      {
+       "url": "https://page-022.example/5-035809e6",
+       "age_days": 281,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 24010,
+       "snippet": "Amazon rainforest: the complete Amazon rainforest guide 6. The majority of the forest is contained within with % of the rainforest, followed by with %, with %, and with minor amounts in and Meanwhile, the relationship be"
+      },
+      {
+       "url": "https://news-020.example/amazon-rainforest-15-1",
+       "age_days": 1760,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 19712,
+       "snippet": "One computer model of future climate change caused by greenhouse gas emissions shows that the Amazon rainforest could become unsustainable under conditions of severely reduced rainfall and increased temperatures, leading"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#16",
+       "age_days": 12,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19713,
+       "snippet": "As indigenous territories continue to be destroyed by deforestation and ecocide, such as in the Peruvian Amazon indigenous peoples' rainforest communities continue to disappear, while others, like the Urarina continue to"
+      },
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#18",
+       "age_days": 17,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19715,
+       "snippet": "To accurately map the Amazon's biomass and subsequent carbon related emissions, the classification of tree growth stages within different parts of the forest is crucial. In 2006 Tatiana Kuplich organized the trees of the"
+      },
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#7",
+       "age_days": 2,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19704,
+       "snippet": "Terra preta (black earth), which is distributed over large areas in the Amazon forest, is now widely accepted as a product of indigenous soil management. The development of this fertile soil allowed agriculture and silvi"
+      },
+      {
+       "url": "https://encyclopedia.example/amazon-rainforest#3",
+       "age_days": 23,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19700,
+       "snippet": "There is evidence that there have been significant changes in Amazon rainforest vegetation over the last 21,000 years through the Last Glacial Maximum (LGM) and subsequent deglaciation. Analyses of sediment deposits from"
+      },
+      {
+       "url": "https://site-038.example/amazon-rainforest-15",
+       "age_days": 1534,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19712,
+       "snippet": "One computer model of future climate change caused by greenhouse gas emissions shows that the Amazon rainforest could become unsustainable under conditions of severely reduced rainfall and increased temperatures, leading"
+      }
+     ]
+    }
+   }
+  ],
+  "importance": [
+   {
+    "feature": "bm25_rank",
+    "share": 0.499562953662278
+   },
+   {
+    "feature": "rrf",
+    "share": 0.18779281239126308
+   },
+   {
+    "feature": "bm25_gap",
+    "share": 0.08330666955140023
+   },
+   {
+    "feature": "cross_gap",
+    "share": 0.055357207424863386
+   },
+   {
+    "feature": "domain_agrees_newest",
+    "share": 0.040347142008180605
+   },
+   {
+    "feature": "bm25",
+    "share": 0.03489109415341978
+   },
+   {
+    "feature": "cross",
+    "share": 0.022909957377267302
+   },
+   {
+    "feature": "type_token",
+    "share": 0.01195518842880194
+   },
+   {
+    "feature": "log_length",
+    "share": 0.011499919351471195
+   },
+   {
+    "feature": "dense",
+    "share": 0.01094335167311485
+   },
+   {
+    "feature": "top_term_share",
+    "share": 0.009569904346496025
+   },
+   {
+    "feature": "dense_gap",
+    "share": 0.007561149738316806
+   },
+   {
+    "feature": "age_vs_newest_copy",
+    "share": 0.005829147928677471
+   },
+   {
+    "feature": "copies_in_candidates",
+    "share": 0.004049817729728649
+   },
+   {
+    "feature": "cluster_size",
+    "share": 0.0036850304083039273
+   },
+   {
+    "feature": "q_len",
+    "share": 0.0030189916372480867
+   },
+   {
+    "feature": "log_age",
+    "share": 0.002359342893531776
+   },
+   {
+    "feature": "domain_consensus",
+    "share": 0.001248086582338939
+   },
+   {
+    "feature": "q_wants_number",
+    "share": 0.0011545338315897718
+   },
+   {
+    "feature": "age_rank_in_cluster",
+    "share": 0.000926855947029135
+   },
+   {
+    "feature": "dense_rank",
+    "share": 0.0006929079176660467
+   },
+   {
+    "feature": "has_number",
+    "share": 0.0006183519735100125
+   },
+   {
+    "feature": "deviates",
+    "share": 0.0005703442741035803
+   },
+   {
+    "feature": "newest_in_cluster",
+    "share": 0.00014923876939940432
+   }
+  ],
+  "gates": {
+   "rows": [
+    {
+     "gate": "grounded@5 gain of standard over production, lower end of 95% interval",
+     "value": 0.06,
+     "limit": "> 0 pts",
+     "pass": true
+    },
+    {
+     "gate": "slice 'fact changed (stale copies exist)': grounded@5 change against production",
+     "value": 0.3063063063063063,
+     "limit": "\u2265 \u22121 pt",
+     "pass": true
+    },
+    {
+     "gate": "slice 'number, unchanged': grounded@5 change against production",
+     "value": 0.06557377049180324,
+     "limit": "\u2265 \u22121 pt",
+     "pass": true
+    },
+    {
+     "gate": "slice 'no number in the answer': grounded@5 change against production",
+     "value": 0.05389718076285244,
+     "limit": "\u2265 \u22121 pt",
+     "pass": true
+    },
+    {
+     "gate": "slice 'question asks for a number': grounded@5 change against production",
+     "value": 0.12727272727272732,
+     "limit": "\u2265 \u22121 pt",
+     "pass": true
+    },
+    {
+     "gate": "int8 cross-encoder: grounded@5 loss against fp32",
+     "value": 0.0,
+     "limit": "\u2264 0.5 pts",
+     "pass": true
+    },
+    {
+     "gate": "flash: p95 latency, one CPU thread",
+     "value": 5.941658349502177,
+     "limit": "\u2264 20 ms",
+     "pass": true
+    },
+    {
+     "gate": "fast: p95 latency, one CPU thread",
+     "value": 32.188706699798786,
+     "limit": "\u2264 60 ms",
+     "pass": true
+    },
+    {
+     "gate": "standard: p95 latency, one CPU thread",
+     "value": 95.0018617502792,
+     "limit": "\u2264 150 ms",
+     "pass": true
+    }
+   ],
+   "pass": true
+  }
+ },
+ "heldout": null
+}

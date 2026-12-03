@@ -1,0 +1,8 @@
+# Fixed before the held-out run. "production" is the best relevance-only ranker: LambdaMART on BM25, bi-encoder
+# and cross-encoder scores, without any signal beyond relevance. See docs/adr/0005.
+shipped: standard             # the tier the gates judge
+baseline: production
+min_grounded_gain: 0.0        # lower end of the 95% interval of grounded@5 gain over production must be above this
+max_slice_drop: 0.01          # no slice may lose more than 1 point of grounded@5 against production
+int8_max_drop: 0.005          # the int8 cross-encoder may lose at most 0.5 points of grounded@5 against fp32
+latency_p95_ms: {flash: 20, fast: 60, standard: 150}   # set after the development run (6, 31, 101 ms), with headroom; ADR 0004

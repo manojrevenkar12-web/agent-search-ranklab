@@ -1,0 +1,17 @@
+# The web around the real paragraphs is simulated, with its own truth. Rates below are assumptions, stated once here.
+seed: 7
+today: "2026-12-01"           # dates are kept as days before this
+reference_domain: encyclopedia.example
+reference_age_days: [0, 29]   # the encyclopedia is edited after every change below, so it is always current
+domains: {mirror: 40, news: 25, spam: 30}
+sloppy_mirror_share: 0.3      # these mirrors also corrupt numbers by mistake
+sloppy_error_rate: 0.25       # share of a sloppy mirror's pages with one number corrupted
+mirrors_per_paragraph: [0.40, 0.30, 0.20, 0.10]   # P(0, 1, 2, 3 mirrors)
+mirror_age_days: [0, 1800]
+mirror_drop_sentence: 0.3     # a mirror drops one sentence
+time_sensitive_share: 0.35    # share of numeric answers that are facts which changed at some point
+change_age_days: [30, 1500]   # when such a fact changed
+stale_copies: [1, 2]          # news pages written before the change, still online
+stale_extra_age_days: [1, 900]
+stale_excerpt_sentences: [2, 4]
+spam_per_article: 8           # keyword-stuffed pages built from an article's words, with digits and names stripped

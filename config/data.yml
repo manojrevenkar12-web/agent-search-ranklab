@@ -1,0 +1,16 @@
+# Real questions and real Wikipedia paragraphs: SQuAD 2.0 (CC BY-SA 4.0), fetched at a pinned commit, never vendored.
+source:
+  repo: https://github.com/rajpurkar/SQuAD-explorer
+  commit: eee5fdbf62f8613a7812b03419e6b29617b74fd1
+  dir: data/squad
+  files: {train: dataset/train-v2.0.json, dev: dataset/dev-v2.0.json}
+# Every paragraph of every article is in the index at every split. Questions come from disjoint articles:
+# training questions from SQuAD's training articles; SQuAD's development articles are split by article into
+# our development set and a held-out set of unseen topics, which runs once.
+split_seed: 2026
+heldout_share: 0.5
+queries:              # answerable questions only; one per (paragraph, question) as SQuAD wrote them
+  train_cross: 20000  # train the cross-encoder
+  train_ltr: 12000    # the learned ranker trains on the first ltr.queries of these (config/models.yml)
+  dev: 1500
+  heldout: 2000

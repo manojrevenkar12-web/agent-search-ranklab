@@ -1,0 +1,32 @@
+threads: 2
+tokenizer: {vocab: 16000, min_frequency: 2}
+bm25: {k1: 1.2, b: 0.75}
+encoder:                     # one small transformer shape for the bi-encoder and the cross-encoder
+  d_model: 128
+  layers: 2
+  heads: 4
+  ff: 256
+  dropout: 0.1
+dense:
+  query_len: 32
+  doc_len: 160
+  batch: 64
+  epochs: 3
+  lr: 0.001
+  temperature: 0.05
+  hard_negatives: 1          # from BM25's top 10
+cross:
+  max_len: 160
+  batch: 64
+  epochs: 1
+  lr: 0.0005
+  match_features: true       # segment and exact-match embeddings (ADR 0005)
+  negatives: 3               # from the hybrid top 30
+candidates: {bm25: 100, dense: 100, rrf_k: 60, keep: 100, dense_weight: 0.25}  # weight chosen on training questions (recall@30)
+ltr:
+  queries: 6000              # trained on cross-encoder scores for questions the cross-encoder never saw
+  num_leaves: 31
+  learning_rate: 0.05
+  n_estimators: 400
+  min_data_in_leaf: 50
+  eval_at: [5, 10]

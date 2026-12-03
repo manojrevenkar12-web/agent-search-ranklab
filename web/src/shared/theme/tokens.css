@@ -1,0 +1,36 @@
+:root {
+  --page: #f3f4f1;
+  --panel: #ffffff;
+  --rule: #d9ddd8;
+  --ink: #14181a;
+  --ink-muted: #5b6468;
+  /* what a result is, for an agent reading it (validated: scripts/validate_palette.js, light, surface #ffffff) */
+  --current: #00875f;
+  --current-soft: #e0f2ea;
+  --stale: #d13b1f;
+  --stale-soft: #fbe7e2;
+  --dup: #2f62c4;
+  --dup-soft: #e5ecf8;
+  --stuffed: #7c5a00;
+  --stuffed-soft: #f3ecdc;
+  --bar: #2f4a55;
+  --focus: #1e5aa8;
+  --pass: #00875f;
+  --fail: #d13b1f;
+  --font: "Public Sans", system-ui, sans-serif;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-3: 2.25rem;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 40px;
+  --space-7: 64px;
+  --radius: 4px;
+  --dur-quick: 180ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+}
