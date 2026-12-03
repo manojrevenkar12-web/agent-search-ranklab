@@ -107,7 +107,7 @@ Standard with the int8 cross-encoder: grounded@5 85.8% against 85.9% in fp32.
 - **Grounded answer@5** (the first page in the top 5 that states a value states the current one): BM25 80.0%, production 81.3%, shipped ranker **88.7%** (+7.4 pts over production, 95% CI +6.0 pts to +8.8 pts), on 1,500 questions.
 - Where a fact changed and stale copies exist: production 51.4%, shipped **82.0%** (111 questions).
 - Top-10 slots spent on near-duplicates: production 42.4%, shipped 0.0%; on keyword-stuffed pages: 8.4% and 0.0%.
-- Latency on one CPU thread, p95: flash **6 ms**, fast 32 ms, standard 95 ms; cost per 1,000 queries $0.0001 to $0.0009 of CPU time.
+- Latency on one CPU thread, p95: flash **5 ms**, fast 35 ms, standard 105 ms; cost per 1,000 queries $0.0001 to $0.0010 of CPU time.
 
 | Gate | Value | Limit | |
 |---|---:|---|---|
@@ -117,9 +117,9 @@ Standard with the int8 cross-encoder: grounded@5 85.8% against 85.9% in fp32.
 | slice 'no number in the answer': grounded@5 change against production | +5.4 pts | ≥ −1 pt | pass |
 | slice 'question asks for a number': grounded@5 change against production | +12.7 pts | ≥ −1 pt | pass |
 | int8 cross-encoder: grounded@5 loss against fp32 | +0.0 pts | ≤ 0.5 pts | pass |
-| flash: p95 latency, one CPU thread | 6 ms | ≤ 20 ms | pass |
-| fast: p95 latency, one CPU thread | 32 ms | ≤ 60 ms | pass |
-| standard: p95 latency, one CPU thread | 95 ms | ≤ 150 ms | pass |
+| flash: p95 latency, one CPU thread | 5 ms | ≤ 20 ms | pass |
+| fast: p95 latency, one CPU thread | 35 ms | ≤ 60 ms | pass |
+| standard: p95 latency, one CPU thread | 105 ms | ≤ 150 ms | pass |
 
 #### Designs on the same candidates
 
@@ -159,9 +159,9 @@ Standard with the int8 cross-encoder: grounded@5 85.8% against 85.9% in fp32.
 
 | Tier | Cross-encoder | Grounded@5 | p50 | p95 | CPU cost per 1,000 queries |
 |---|---|---:|---:|---:|---:|
-| flash | none | 88.1% | 5 ms | 6 ms | $0.0001 |
-| fast | top 10, onnx-int8 | 88.5% | 27 ms | 32 ms | $0.0003 |
-| standard | top 30, onnx-fp32 | 88.7% | 84 ms | 95 ms | $0.0009 |
+| flash | none | 88.1% | 5 ms | 5 ms | $0.0001 |
+| fast | top 10, onnx-int8 | 88.5% | 28 ms | 35 ms | $0.0003 |
+| standard | top 30, onnx-fp32 | 88.7% | 87 ms | 105 ms | $0.0010 |
 
 Standard with the int8 cross-encoder: grounded@5 88.7% against 88.7% in fp32.
 
