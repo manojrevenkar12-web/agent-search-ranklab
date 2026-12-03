@@ -246,7 +246,7 @@ pip install -e ".[dev]"
 rank fetch                # SQuAD 2.0 at the pinned commit
 pytest -q
 rank build                # about 45 minutes on 2 CPU cores; models/ is not committed
-rank run dev && rank report
+OMP_NUM_THREADS=1 rank run dev && rank report
 rank why dev <qid>        # the record behind any number
 cd web && npm ci && npm run dev
 ```

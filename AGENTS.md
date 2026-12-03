@@ -21,7 +21,7 @@ rank fetch                # sparse clone of SQuAD 2.0 at the pinned commit
 pytest -q
 ruff check src tests && ruff format --check src tests && mypy src
 rank build                # tokenizer, BM25, signals, bi-encoder, cross-encoder, rankers (models/, not committed)
-rank run dev && rank report
+OMP_NUM_THREADS=1 rank run dev && rank report   # one BLAS thread, so latency is one CPU thread
 rank run heldout          # once
 cd web && npm ci && npm run dev
 ```
