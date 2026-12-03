@@ -1901,5 +1901,1907 @@
    "pass": true
   }
  },
- "heldout": null
+ "heldout": {
+  "split": "heldout",
+  "machine": {
+   "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+   "torch": "2.15.0+cu132",
+   "lightgbm": "4.7.0",
+   "python": "3.13.18"
+  },
+  "artifacts": {
+   "key": "eb21f84a0d24",
+   "dense": {
+    "seconds": 1056.6101727485657,
+    "pairs": 20000
+   },
+   "cross": {
+    "seconds": 643.905519247055,
+    "pairs": 80000
+   }
+  },
+  "queries": 2000,
+  "candidates_per_query": 100,
+  "index_pages": 55762,
+  "page_kinds": {
+   "reference": 20239,
+   "stale": 11559,
+   "mirror": 20148,
+   "spam": 3816
+  },
+  "slices": {
+   "all": 2000,
+   "fact changed (stale copies exist)": 141,
+   "number, unchanged": 226,
+   "no number in the answer": 1633,
+   "question asks for a number": 316
+  },
+  "table": {
+   "hybrid": {
+    "all": {
+     "grounded": 0.7695,
+     "current": 0.796,
+     "conflict": 0.0425,
+     "ndcg": 0.6356804544258384,
+     "rr": 0.6589046068140094,
+     "dup_share": 0.4265,
+     "spam_share": 0.11325
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.41134751773049644,
+     "current": 0.7801418439716312,
+     "conflict": 0.5673758865248227,
+     "ndcg": 0.5812087698804131,
+     "rr": 0.4951066621436979,
+     "dup_share": 0.5042553191489362,
+     "spam_share": 0.08794326241134752
+    },
+    "number, unchanged": {
+     "grounded": 0.7654867256637168,
+     "current": 0.7699115044247787,
+     "conflict": 0.022123893805309734,
+     "ndcg": 0.6108250231766499,
+     "rr": 0.6307223786452446,
+     "dup_share": 0.4446902654867257,
+     "spam_share": 0.1
+    },
+    "no number in the answer": {
+     "grounded": 0.8009797917942437,
+     "current": 0.8009797917942437,
+     "conflict": 0.0,
+     "ndcg": 0.643823647924443,
+     "rr": 0.6769478975455799,
+     "dup_share": 0.4172688303735457,
+     "spam_share": 0.11726883037354562
+    },
+    "question asks for a number": {
+     "grounded": 0.6708860759493671,
+     "current": 0.7753164556962026,
+     "conflict": 0.16455696202531644,
+     "ndcg": 0.6045758404026171,
+     "rr": 0.6045182293515831,
+     "dup_share": 0.45537974683544297,
+     "spam_share": 0.10443037974683544
+    }
+   },
+   "cross-encoder": {
+    "all": {
+     "grounded": 0.7455,
+     "current": 0.77,
+     "conflict": 0.0395,
+     "ndcg": 0.6390677028976525,
+     "rr": 0.6868538604341942,
+     "dup_share": 0.4473,
+     "spam_share": 0.060450000000000004
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.36879432624113473,
+     "current": 0.6950354609929078,
+     "conflict": 0.524822695035461,
+     "ndcg": 0.538996524094217,
+     "rr": 0.45879164396843636,
+     "dup_share": 0.5368794326241134,
+     "spam_share": 0.03900709219858156
+    },
+    "number, unchanged": {
+     "grounded": 0.7433628318584071,
+     "current": 0.7566371681415929,
+     "conflict": 0.022123893805309734,
+     "ndcg": 0.6318270436316665,
+     "rr": 0.6820546899259464,
+     "dup_share": 0.46415929203539824,
+     "spam_share": 0.046017699115044254
+    },
+    "no number in the answer": {
+     "grounded": 0.7783221065523577,
+     "current": 0.7783221065523577,
+     "conflict": 0.0,
+     "ndcg": 0.648710339275728,
+     "rr": 0.7072098831265002,
+     "dup_share": 0.43723208818126147,
+     "spam_share": 0.06429883649724434
+    },
+    "question asks for a number": {
+     "grounded": 0.6360759493670886,
+     "current": 0.7468354430379747,
+     "conflict": 0.14556962025316456,
+     "ndcg": 0.6007328530150209,
+     "rr": 0.612641122831925,
+     "dup_share": 0.4768987341772152,
+     "spam_share": 0.05063291139240506
+    }
+   },
+   "production": {
+    "all": {
+     "grounded": 0.8085,
+     "current": 0.834,
+     "conflict": 0.0425,
+     "ndcg": 0.6942181252632709,
+     "rr": 0.7550604414900592,
+     "dup_share": 0.44110000000000005,
+     "spam_share": 0.059000000000000004
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.46099290780141844,
+     "current": 0.8014184397163121,
+     "conflict": 0.5602836879432624,
+     "ndcg": 0.6210651781194048,
+     "rr": 0.5599630778969809,
+     "dup_share": 0.5255319148936171,
+     "spam_share": 0.03829787234042553
+    },
+    "number, unchanged": {
+     "grounded": 0.8008849557522124,
+     "current": 0.8141592920353983,
+     "conflict": 0.02654867256637168,
+     "ndcg": 0.6689823539345005,
+     "rr": 0.727760534151617,
+     "dup_share": 0.4491150442477877,
+     "spam_share": 0.058849557522123896
+    },
+    "no number in the answer": {
+     "grounded": 0.8395590936925903,
+     "current": 0.8395590936925903,
+     "conflict": 0.0,
+     "ndcg": 0.7040269739268269,
+     "rr": 0.7756841446897604,
+     "dup_share": 0.4327005511328843,
+     "spam_share": 0.06080832823025107
+    },
+    "question asks for a number": {
+     "grounded": 0.7278481012658228,
+     "current": 0.8291139240506329,
+     "conflict": 0.15822784810126583,
+     "ndcg": 0.6623216222537965,
+     "rr": 0.6936258985466794,
+     "dup_share": 0.47151898734177217,
+     "spam_share": 0.057594936708860754
+    }
+   },
+   "ranker-flash": {
+    "all": {
+     "grounded": 0.8335,
+     "current": 0.8375,
+     "conflict": 0.0405,
+     "ndcg": 0.7138422817233575,
+     "rr": 0.7755666087785744,
+     "dup_share": 0.44415,
+     "spam_share": 0.0001
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.7801418439716312,
+     "current": 0.8297872340425532,
+     "conflict": 0.5390070921985816,
+     "ndcg": 0.7068725973836573,
+     "rr": 0.7589444550929574,
+     "dup_share": 0.5156028368794326,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8097345132743363,
+     "current": 0.8141592920353983,
+     "conflict": 0.022123893805309734,
+     "ndcg": 0.6775457959397233,
+     "rr": 0.7254220542157326,
+     "dup_share": 0.4557522123893805,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8413962033067973,
+     "current": 0.8413962033067973,
+     "conflict": 0.0,
+     "ndcg": 0.7194673468054145,
+     "rr": 0.7839416198017676,
+     "dup_share": 0.43637477036129824,
+     "spam_share": 0.00012247397428046542
+    },
+    "question asks for a number": {
+     "grounded": 0.819620253164557,
+     "current": 0.8291139240506329,
+     "conflict": 0.13924050632911392,
+     "ndcg": 0.6953219515259667,
+     "rr": 0.7560655089283512,
+     "dup_share": 0.4762658227848101,
+     "spam_share": 0.0
+    }
+   },
+   "ranker": {
+    "all": {
+     "grounded": 0.84,
+     "current": 0.843,
+     "conflict": 0.04,
+     "ndcg": 0.7177385408225553,
+     "rr": 0.7826456497425845,
+     "dup_share": 0.44289999999999996,
+     "spam_share": 0.00015000000000000001
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8014184397163121,
+     "current": 0.8368794326241135,
+     "conflict": 0.5319148936170213,
+     "ndcg": 0.7027302469348544,
+     "rr": 0.7427678314198297,
+     "dup_share": 0.5134751773049646,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8008849557522124,
+     "current": 0.8053097345132744,
+     "conflict": 0.022123893805309734,
+     "ndcg": 0.6801955855434132,
+     "rr": 0.7299650690521335,
+     "dup_share": 0.4530973451327434,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8487446417636252,
+     "current": 0.8487446417636252,
+     "conflict": 0.0,
+     "ndcg": 0.7242301987106455,
+     "rr": 0.7933796262395536,
+     "dup_share": 0.4353949785670545,
+     "spam_share": 0.00018371096142069814
+    },
+    "question asks for a number": {
+     "grounded": 0.8291139240506329,
+     "current": 0.8322784810126582,
+     "conflict": 0.14240506329113925,
+     "ndcg": 0.6955907926119302,
+     "rr": 0.7561201841894127,
+     "dup_share": 0.46962025316455697,
+     "spam_share": 0.0
+    }
+   },
+   "standard-no-freshness": {
+    "all": {
+     "grounded": 0.8665,
+     "current": 0.8665,
+     "conflict": 0.0065,
+     "ndcg": 0.5063813772654083,
+     "rr": 0.7959248171281804,
+     "dup_share": 0.0,
+     "spam_share": 0.0003
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8085106382978723,
+     "current": 0.8085106382978723,
+     "conflict": 0.09219858156028368,
+     "ndcg": 0.4790720974674383,
+     "rr": 0.7464550230304295,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8495575221238938,
+     "current": 0.8495575221238938,
+     "conflict": 0.0,
+     "ndcg": 0.47673238180542826,
+     "rr": 0.7509971869028486,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8738518064911206,
+     "current": 0.8738518064911206,
+     "conflict": 0.0,
+     "ndcg": 0.5128426641150526,
+     "rr": 0.8064140304770522,
+     "dup_share": 0.0,
+     "spam_share": 0.0003674219228413962
+    },
+    "question asks for a number": {
+     "grounded": 0.8639240506329114,
+     "current": 0.8639240506329114,
+     "conflict": 0.00949367088607595,
+     "ndcg": 0.4857795128683805,
+     "rr": 0.7756955883856209,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "standard-no-duplicates": {
+    "all": {
+     "grounded": 0.8425,
+     "current": 0.845,
+     "conflict": 0.041,
+     "ndcg": 0.7180438469454977,
+     "rr": 0.7825320685116237,
+     "dup_share": 0.4458,
+     "spam_share": 0.0003
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.7872340425531915,
+     "current": 0.8226950354609929,
+     "conflict": 0.5460992907801419,
+     "ndcg": 0.7013172736593674,
+     "rr": 0.7401360284600215,
+     "dup_share": 0.5099290780141844,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8053097345132744,
+     "current": 0.8053097345132744,
+     "conflict": 0.022123893805309734,
+     "ndcg": 0.6785634780856146,
+     "rr": 0.7291265008624322,
+     "dup_share": 0.4575221238938053,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8524188609920392,
+     "current": 0.8524188609920392,
+     "conflict": 0.0,
+     "ndcg": 0.7249519977083133,
+     "rr": 0.7935838137265615,
+     "dup_share": 0.4386405388854868,
+     "spam_share": 0.0003674219228413962
+    },
+    "question asks for a number": {
+     "grounded": 0.8291139240506329,
+     "current": 0.8354430379746836,
+     "conflict": 0.14556962025316456,
+     "ndcg": 0.6932058827492377,
+     "rr": 0.7527139390544857,
+     "dup_share": 0.4727848101265823,
+     "spam_share": 0.0
+    }
+   },
+   "standard-no-source": {
+    "all": {
+     "grounded": 0.8625,
+     "current": 0.8625,
+     "conflict": 0.0075,
+     "ndcg": 0.5022674529316684,
+     "rr": 0.7919678437798662,
+     "dup_share": 0.0,
+     "spam_share": 0.00685
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.7943262411347518,
+     "current": 0.7943262411347518,
+     "conflict": 0.10638297872340426,
+     "ndcg": 0.4723750770011425,
+     "rr": 0.7378363781609861,
+     "dup_share": 0.0,
+     "spam_share": 0.0035460992907801418
+    },
+    "number, unchanged": {
+     "grounded": 0.8451327433628318,
+     "current": 0.8451327433628318,
+     "conflict": 0.0,
+     "ndcg": 0.47541414623684125,
+     "rr": 0.7466438859958366,
+     "dup_share": 0.0,
+     "spam_share": 0.003982300884955752
+    },
+    "no number in the answer": {
+     "grounded": 0.870789957134109,
+     "current": 0.870789957134109,
+     "conflict": 0.0,
+     "ndcg": 0.5085648640273421,
+     "rr": 0.8029144151892065,
+     "dup_share": 0.0,
+     "spam_share": 0.0075321494182486225
+    },
+    "question asks for a number": {
+     "grounded": 0.8544303797468354,
+     "current": 0.8544303797468354,
+     "conflict": 0.012658227848101266,
+     "ndcg": 0.48008336357453485,
+     "rr": 0.7655782174037151,
+     "dup_share": 0.0,
+     "spam_share": 0.005063291139240506
+    }
+   },
+   "standard-no-stuffing": {
+    "all": {
+     "grounded": 0.8645,
+     "current": 0.8645,
+     "conflict": 0.008,
+     "ndcg": 0.5033879709678414,
+     "rr": 0.7905838574799005,
+     "dup_share": 0.0,
+     "spam_share": 0.00035000000000000005
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.7730496453900709,
+     "current": 0.7730496453900709,
+     "conflict": 0.11347517730496454,
+     "ndcg": 0.4605056890754645,
+     "rr": 0.7144744230565371,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.831858407079646,
+     "current": 0.831858407079646,
+     "conflict": 0.0,
+     "ndcg": 0.4781133820149151,
+     "rr": 0.7536358606963349,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8769136558481323,
+     "current": 0.8769136558481323,
+     "conflict": 0.0,
+     "ndcg": 0.5105884969018195,
+     "rr": 0.8022689018931154,
+     "dup_share": 0.0,
+     "spam_share": 0.00042865890998162895
+    },
+    "question asks for a number": {
+     "grounded": 0.8386075949367089,
+     "current": 0.8386075949367089,
+     "conflict": 0.0189873417721519,
+     "ndcg": 0.47942032582890753,
+     "rr": 0.7661425016706253,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "standard-no-freshness+source": {
+    "all": {
+     "grounded": 0.8435,
+     "current": 0.8435,
+     "conflict": 0.022,
+     "ndcg": 0.4919808527781861,
+     "rr": 0.7767108632319186,
+     "dup_share": 0.0,
+     "spam_share": 0.017050000000000003
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.6028368794326241,
+     "current": 0.6028368794326241,
+     "conflict": 0.3049645390070922,
+     "ndcg": 0.3767744802329275,
+     "rr": 0.5584766581348269,
+     "dup_share": 0.0,
+     "spam_share": 0.012765957446808512
+    },
+    "number, unchanged": {
+     "grounded": 0.8362831858407079,
+     "current": 0.8362831858407079,
+     "conflict": 0.004424778761061947,
+     "ndcg": 0.47306630516473214,
+     "rr": 0.7472963346532248,
+     "dup_share": 0.0,
+     "spam_share": 0.012831858407079648
+    },
+    "no number in the answer": {
+     "grounded": 0.865278628291488,
+     "current": 0.865278628291488,
+     "conflict": 0.0,
+     "ndcg": 0.5045459392996325,
+     "rr": 0.7996249516443341,
+     "dup_share": 0.0,
+     "spam_share": 0.018003674219228414
+    },
+    "question asks for a number": {
+     "grounded": 0.7911392405063291,
+     "current": 0.7911392405063291,
+     "conflict": 0.07278481012658228,
+     "ndcg": 0.4529401113600176,
+     "rr": 0.7206550713696233,
+     "dup_share": 0.0,
+     "spam_share": 0.013924050632911394
+    }
+   },
+   "flash": {
+    "all": {
+     "grounded": 0.8585,
+     "current": 0.8585,
+     "conflict": 0.0075,
+     "ndcg": 0.5027591242664607,
+     "rr": 0.7867284080268366,
+     "dup_share": 0.0,
+     "spam_share": 0.0002
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.7872340425531915,
+     "current": 0.7872340425531915,
+     "conflict": 0.09929078014184398,
+     "ndcg": 0.4789709734301157,
+     "rr": 0.7502501247354972,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8407079646017699,
+     "current": 0.8407079646017699,
+     "conflict": 0.004424778761061947,
+     "ndcg": 0.47247176094035265,
+     "rr": 0.7422994219461352,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8671157379056951,
+     "current": 0.8671157379056951,
+     "conflict": 0.0,
+     "ndcg": 0.5090047295203647,
+     "rr": 0.7960268702425851,
+     "dup_share": 0.0,
+     "spam_share": 0.00024494794856093084
+    },
+    "question asks for a number": {
+     "grounded": 0.8449367088607594,
+     "current": 0.8449367088607594,
+     "conflict": 0.012658227848101266,
+     "ndcg": 0.48145655305150276,
+     "rr": 0.7671480592460215,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "fast": {
+    "all": {
+     "grounded": 0.861,
+     "current": 0.861,
+     "conflict": 0.007,
+     "ndcg": 0.5051171962578294,
+     "rr": 0.7963973547024344,
+     "dup_share": 0.0,
+     "spam_share": 0.00039999999999999996
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8156028368794326,
+     "current": 0.8156028368794326,
+     "conflict": 0.09219858156028368,
+     "ndcg": 0.4822210933159362,
+     "rr": 0.7542568822905232,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8362831858407079,
+     "current": 0.8362831858407079,
+     "conflict": 0.004424778761061947,
+     "ndcg": 0.47473925400290296,
+     "rr": 0.7492872759020796,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8683404776484996,
+     "current": 0.8683404776484996,
+     "conflict": 0.0,
+     "ndcg": 0.5112983141172417,
+     "rr": 0.8065557652468066,
+     "dup_share": 0.0,
+     "spam_share": 0.0004898958971218616
+    },
+    "question asks for a number": {
+     "grounded": 0.8544303797468354,
+     "current": 0.8544303797468354,
+     "conflict": 0.012658227848101266,
+     "ndcg": 0.4833851991945243,
+     "rr": 0.7747027786533893,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "standard": {
+    "all": {
+     "grounded": 0.8585,
+     "current": 0.8585,
+     "conflict": 0.0065,
+     "ndcg": 0.5057596520130968,
+     "rr": 0.7949198370917696,
+     "dup_share": 0.0,
+     "spam_share": 0.00039999999999999996
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8085106382978723,
+     "current": 0.8085106382978723,
+     "conflict": 0.0851063829787234,
+     "ndcg": 0.479687567421145,
+     "rr": 0.745343299482146,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8230088495575221,
+     "current": 0.8230088495575221,
+     "conflict": 0.004424778761061947,
+     "ndcg": 0.4752256085209089,
+     "rr": 0.7452283618262814,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8677281077770974,
+     "current": 0.8677281077770974,
+     "conflict": 0.0,
+     "ndcg": 0.5122366010374076,
+     "rr": 0.8060775622681059,
+     "dup_share": 0.0,
+     "spam_share": 0.0004898958971218616
+    },
+    "question asks for a number": {
+     "grounded": 0.8449367088607594,
+     "current": 0.8449367088607594,
+     "conflict": 0.00949367088607595,
+     "ndcg": 0.4840895866542596,
+     "rr": 0.7707161083502148,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "standard-int8": {
+    "all": {
+     "grounded": 0.858,
+     "current": 0.858,
+     "conflict": 0.007,
+     "ndcg": 0.5053955182703893,
+     "rr": 0.7941185203937617,
+     "dup_share": 0.0,
+     "spam_share": 0.00039999999999999996
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.8085106382978723,
+     "current": 0.8085106382978723,
+     "conflict": 0.09219858156028368,
+     "ndcg": 0.4779924937846181,
+     "rr": 0.7400231572408522,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "number, unchanged": {
+     "grounded": 0.8230088495575221,
+     "current": 0.8230088495575221,
+     "conflict": 0.004424778761061947,
+     "ndcg": 0.4743210567140286,
+     "rr": 0.7428755032787326,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    },
+    "no number in the answer": {
+     "grounded": 0.8671157379056951,
+     "current": 0.8671157379056951,
+     "conflict": 0.0,
+     "ndcg": 0.512062177648363,
+     "rr": 0.8058811462802017,
+     "dup_share": 0.0,
+     "spam_share": 0.0004898958971218616
+    },
+    "question asks for a number": {
+     "grounded": 0.8449367088607594,
+     "current": 0.8449367088607594,
+     "conflict": 0.012658227848101266,
+     "ndcg": 0.4827992591681157,
+     "rr": 0.7667918065619889,
+     "dup_share": 0.0,
+     "spam_share": 0.0
+    }
+   },
+   "bm25": {
+    "all": {
+     "grounded": 0.784,
+     "current": 0.816,
+     "conflict": 0.0445,
+     "ndcg": 0.6715747215924696,
+     "rr": 0.7276393877717523,
+     "dup_share": 0.42455000000000004,
+     "spam_share": 0.1274
+    },
+    "fact changed (stale copies exist)": {
+     "grounded": 0.3546099290780142,
+     "current": 0.7872340425531915,
+     "conflict": 0.5957446808510638,
+     "ndcg": 0.5852532761549021,
+     "rr": 0.49042551768938686,
+     "dup_share": 0.5106382978723404,
+     "spam_share": 0.09574468085106383
+    },
+    "number, unchanged": {
+     "grounded": 0.7831858407079646,
+     "current": 0.7964601769911505,
+     "conflict": 0.022123893805309734,
+     "ndcg": 0.6503641330560325,
+     "rr": 0.7030343300110475,
+     "dup_share": 0.4473451327433628,
+     "spam_share": 0.11327433628318585
+    },
+    "no number in the answer": {
+     "grounded": 0.8211879975505205,
+     "current": 0.8211879975505205,
+     "conflict": 0.0,
+     "ndcg": 0.6819635255213928,
+     "rr": 0.7515266497041057,
+     "dup_share": 0.4139620330679731,
+     "spam_share": 0.13208818126148195
+    },
+    "question asks for a number": {
+     "grounded": 0.6740506329113924,
+     "current": 0.8069620253164557,
+     "conflict": 0.16455696202531644,
+     "ndcg": 0.6357199314723979,
+     "rr": 0.6594664357854533,
+     "dup_share": 0.4588607594936709,
+     "spam_share": 0.11930379746835441
+    }
+   }
+  },
+  "ci_vs_production": {
+   "hybrid": [
+    -0.039,
+    -0.051,
+    -0.027
+   ],
+   "cross-encoder": [
+    -0.063,
+    -0.0765,
+    -0.04948750000000007
+   ],
+   "ranker-flash": [
+    0.025,
+    0.0135,
+    0.0365
+   ],
+   "ranker": [
+    0.0315,
+    0.021,
+    0.042
+   ],
+   "standard-no-freshness": [
+    0.058,
+    0.0465,
+    0.0695
+   ],
+   "standard-no-duplicates": [
+    0.034,
+    0.024,
+    0.0445
+   ],
+   "standard-no-source": [
+    0.054,
+    0.042,
+    0.065
+   ],
+   "standard-no-stuffing": [
+    0.056,
+    0.0445,
+    0.0675
+   ],
+   "standard-no-freshness+source": [
+    0.035,
+    0.023987500000000002,
+    0.0465
+   ],
+   "flash": [
+    0.05,
+    0.0375,
+    0.0625
+   ],
+   "fast": [
+    0.0525,
+    0.0405,
+    0.06451249999999993
+   ],
+   "standard": [
+    0.05,
+    0.0384875,
+    0.06151249999999993
+   ],
+   "standard-int8": [
+    0.0495,
+    0.038,
+    0.0615
+   ],
+   "bm25": [
+    -0.0245,
+    -0.035,
+    -0.014
+   ]
+  },
+  "ci_vs_bm25": {
+   "cross-encoder": [
+    -0.0385,
+    -0.054,
+    -0.024
+   ],
+   "production": [
+    0.0245,
+    0.014,
+    0.035
+   ],
+   "standard": [
+    0.0745,
+    0.0615,
+    0.0885
+   ]
+  },
+  "latency": {
+   "flash": {
+    "p50_ms": 5.010441499962326,
+    "p95_ms": 5.480687399540329,
+    "mean_ms": 5.050582689985579,
+    "usd_per_1k": 5.611758544428421e-05,
+    "cross_depth": 0,
+    "ranker": "flash",
+    "runtime": "none"
+   },
+   "fast": {
+    "p50_ms": 30.133443999602605,
+    "p95_ms": 37.7531315999022,
+    "mean_ms": 30.33282661332123,
+    "usd_per_1k": 0.00033703140681468036,
+    "cross_depth": 10,
+    "ranker": "full",
+    "runtime": "onnx-int8"
+   },
+   "standard": {
+    "p50_ms": 90.37644749969331,
+    "p95_ms": 111.65673255068214,
+    "mean_ms": 90.57370718336036,
+    "usd_per_1k": 0.0010063745242595596,
+    "cross_depth": 30,
+    "ranker": "full",
+    "runtime": "onnx-fp32"
+   }
+  },
+  "label_audit": {
+   "candidates": 200000,
+   "naive_positive": 10686,
+   "true_current": 4275,
+   "agree": 4275,
+   "naive_precision": 0.40005614823133073,
+   "naive_recall": 1.0,
+   "false_positive_kinds": {
+    "a page about another topic": 3177,
+    "another paragraph of the same article": 2554,
+    "keyword-stuffed page": 680
+   },
+   "stale_or_corrupted_invisible_to_naive": 250,
+   "naive_hit_at_5": {
+    "hybrid": 0.8265,
+    "production": 0.857,
+    "standard": 0.887
+   }
+  },
+  "causes": {
+   "production": {
+    "duplicates above it": 147,
+    "keyword-stuffed pages above it": 22,
+    "no current page retrieved": 107,
+    "other pages of the topic above it": 50,
+    "stale or corrupted copy ranked first": 57
+   },
+   "standard": {
+    "no current page retrieved": 107,
+    "other pages of the topic above it": 165,
+    "stale or corrupted copy ranked first": 11
+   }
+  },
+  "examples": [
+   {
+    "qid": "5705e26d75f01819005e76d5",
+    "question": "Despite being traditionall described as \"eight counties\", how many counties does this region actually have?",
+    "answers": [
+     "10 counties",
+     "10"
+    ],
+    "cause": "stale or corrupted copy ranked first",
+    "lists": {
+     "production": [
+      {
+       "url": "https://news-013.example/southern-california-0-0",
+       "age_days": 982,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19407,
+       "snippet": "Southern California, often abbreviated SoCal, is a geographic and cultural region that generally comprises California's southernmost 8 counties. The region is traditionally described as \"eight counties\", based on demogra"
+      },
+      {
+       "url": "https://encyclopedia.example/southern-california#0",
+       "age_days": 2,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19407,
+       "snippet": "Southern California, often abbreviated SoCal, is a geographic and cultural region that generally comprises California's southernmost 10 counties. The region is traditionally described as \"eight counties\", based on demogr"
+      },
+      {
+       "url": "https://site-028.example/southern-california-0",
+       "age_days": 89,
+       "label": "current answer",
+       "kind": "mirror",
+       "cluster": 19407,
+       "snippet": "Southern California, often abbreviated SoCal, is a geographic and cultural region that generally comprises California's southernmost 10 counties. The region is traditionally described as \"eight counties\", based on demogr"
+      },
+      {
+       "url": "https://news-023.example/southern-california-0-1",
+       "age_days": 1559,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19407,
+       "snippet": "Southern California, often abbreviated SoCal, is a geographic and cultural region that generally comprises California's southernmost 8 counties. The region is traditionally described as \"eight counties\", based on demogra"
+      },
+      {
+       "url": "https://encyclopedia.example/richmond-virginia#57",
+       "age_days": 27,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19135,
+       "snippet": "Local transit and paratransit bus service in Richmond, Henrico, and Chesterfield counties is provided by the Greater Richmond Transit Company (GRTC). The GRTC, however, serves only small parts of the suburban counties. T"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/southern-california#0",
+       "age_days": 2,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19407,
+       "snippet": "Southern California, often abbreviated SoCal, is a geographic and cultural region that generally comprises California's southernmost 10 counties. The region is traditionally described as \"eight counties\", based on demogr"
+      },
+      {
+       "url": "https://news-001.example/estonia-54-0",
+       "age_days": 1454,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 13511,
+       "snippet": "Modern Estonia is a fairly ethnically heterogeneous country, but this heterogeneity is not a feature of much of the country as the non-Estonian population is concentrated in two of Estonia's counties. Thirteen of Estonia"
+      },
+      {
+       "url": "https://site-006.example/richmond-virginia-57",
+       "age_days": 1221,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19135,
+       "snippet": "The GRTC, however, serves only small parts of the suburban counties. The far West End (Innsbrook and Short Pump) and almost all of Chesterfield County have no public transportation despite dense housing, retail, and offi"
+      },
+      {
+       "url": "https://encyclopedia.example/liberia#10",
+       "age_days": 3,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 17017,
+       "snippet": "Liberia is divided into fifteen counties, which, in turn, are subdivided into a total of 90 districts and further subdivided into clans. The oldest counties are Grand Bassa and Montserrado, both founded in 1839 prior to "
+      },
+      {
+       "url": "https://site-013.example/tristan-da-cunha-25",
+       "age_days": 702,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 3360,
+       "snippet": "The islands have a population of 301. The main settlement is Edinburgh of the Seven Seas (known locally as \"The Settlement\"). The only religion is Christianity, with denominations of Anglican and Roman Catholic. The curr"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "5706139252bb891400689867",
+    "question": "How many campuses does the University of California have?",
+    "answers": [
+     "5"
+    ],
+    "cause": "stale or corrupted copy ranked first",
+    "lists": {
+     "production": [
+      {
+       "url": "https://news-006.example/southern-california-34-0",
+       "age_days": 399,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19441,
+       "snippet": "Amongst these include 3 University of California campuses (Irvine, Los Angeles, Riverside, Santa Barbara, and San Diego); 12 California State University campuses (Bakersfield, Channel Islands, Dominguez Hills, Fullerton,"
+      },
+      {
+       "url": "https://site-039.example/southern-california-34",
+       "age_days": 1225,
+       "label": "stale or corrupted value",
+       "kind": "mirror",
+       "cluster": 19441,
+       "snippet": "The Tech Coast is a moniker that has gained use as a descriptor for the region's diversified technology and industrial base as well as its multitude of prestigious and world-renowned research universities and other publi"
+      },
+      {
+       "url": "https://site-031.example/southern-california-34",
+       "age_days": 1388,
+       "label": "stale or corrupted value",
+       "kind": "mirror",
+       "cluster": 19441,
+       "snippet": "The Tech Coast is a moniker that has gained use as a descriptor for the region's diversified technology and industrial base as well as its multitude of prestigious and world-renowned research universities and other publi"
+      },
+      {
+       "url": "https://news-013.example/southern-california-34-1",
+       "age_days": 385,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19441,
+       "snippet": "The Tech Coast is a moniker that has gained use as a descriptor for the region's diversified technology and industrial base as well as its multitude of prestigious and world-renowned research universities and other publi"
+      },
+      {
+       "url": "https://encyclopedia.example/southern-california#34",
+       "age_days": 22,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19441,
+       "snippet": "The Tech Coast is a moniker that has gained use as a descriptor for the region's diversified technology and industrial base as well as its multitude of prestigious and world-renowned research universities and other publi"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/southern-california#34",
+       "age_days": 22,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19441,
+       "snippet": "The Tech Coast is a moniker that has gained use as a descriptor for the region's diversified technology and industrial base as well as its multitude of prestigious and world-renowned research universities and other publi"
+      },
+      {
+       "url": "https://site-025.example/mexico-city-76",
+       "age_days": 785,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 8951,
+       "snippet": "The second largest higher-education institution is the National Polytechnic Institute (IPN), which includes among many other relevant centers the Centro de Investigaci\u00f3n y de Estudios Avanzados (Cinvestav), where varied "
+      },
+      {
+       "url": "https://site-032.example/melbourne-61",
+       "age_days": 715,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 6536,
+       "snippet": "Melbourne universities have campuses all over Australia and some internationally. Swinburne University has campuses in Malaysia, while Monash has a research centre based in Prato, Italy. The University of Melbourne, the "
+      },
+      {
+       "url": "https://encyclopedia.example/university-of-kansas#2",
+       "age_days": 12,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 3366,
+       "snippet": "Enrollment at the Lawrence and Edwards campuses was 23,597 students in fall 2014; an additional 3,371 students were enrolled at the KU Medical Center for a total enrollment of 26,968 students across the three campuses. T"
+      },
+      {
+       "url": "https://site-017.example/somerset-36",
+       "age_days": 1336,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 9931,
+       "snippet": "The University of Bath and Bath Spa University are higher education establishments in the north-east of the county. It has a purpose-built campus at Claverton on the outskirts of Bath, and has 15,000 students. Bath Spa U"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "570d2d68fed7b91900d45cbb",
+    "question": "How much Victorian farmland is farmed in grains?",
+    "answers": [
+     "26,000 square kilometres"
+    ],
+    "cause": "stale or corrupted copy ranked first",
+    "lists": {
+     "production": [
+      {
+       "url": "https://news-021.example/victoria-australia-7-0",
+       "age_days": 922,
+       "label": "stale or corrupted value",
+       "kind": "stale",
+       "cluster": 19478,
+       "snippet": "More than 20,390 square kilometres (10,000 sq mi) of Victorian farmland are sown for grain, mostly in the state's west. More than 47% of this area is sown for wheat, 33% for barley and 7% for oats. A further 6,000 square"
+      },
+      {
+       "url": "https://news-002.example/victoria-australia-7-0",
+       "age_days": 401,
+       "label": "current answer",
+       "kind": "stale",
+       "cluster": 19478,
+       "snippet": "More than 26,000 square kilometres (10,000 sq mi) of Victorian farmland are sown for grain, mostly in the state's west. More than 47% of this area is sown for wheat, 33% for barley and 7% for oats."
+      },
+      {
+       "url": "https://encyclopedia.example/victoria-australia#7",
+       "age_days": 24,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19478,
+       "snippet": "More than 26,000 square kilometres (10,000 sq mi) of Victorian farmland are sown for grain, mostly in the state's west. More than 50% of this area is sown for wheat, 33% for barley and 7% for oats. A further 6,000 square"
+      },
+      {
+       "url": "https://encyclopedia.example/victoria-australia#23",
+       "age_days": 10,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19494,
+       "snippet": "During 2003\u201304, the gross value of Victorian agricultural production increased by 17% to $8.7 billion. This represented 24% of national agricultural production total gross value. As of 2004, an estimated 32,463 farms occ"
+      },
+      {
+       "url": "https://site-023.example/victoria-australia-23",
+       "age_days": 161,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19494,
+       "snippet": "During 2003\u201304, the gross value of Victorian agricultural production increased by 17% to $8.7 billion. This represented 24% of national agricultural production total gross value. As of 2004, an estimated 32,463 farms occ"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://site-023.example/victoria-australia-23",
+       "age_days": 161,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19494,
+       "snippet": "During 2003\u201304, the gross value of Victorian agricultural production increased by 17% to $8.7 billion. This represented 24% of national agricultural production total gross value. As of 2004, an estimated 32,463 farms occ"
+      },
+      {
+       "url": "https://encyclopedia.example/victoria-australia#7",
+       "age_days": 24,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19478,
+       "snippet": "More than 26,000 square kilometres (10,000 sq mi) of Victorian farmland are sown for grain, mostly in the state's west. More than 50% of this area is sown for wheat, 33% for barley and 7% for oats. A further 6,000 square"
+      },
+      {
+       "url": "https://encyclopedia.example/beer#11",
+       "age_days": 18,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 5769,
+       "snippet": "The first step, where the wort is prepared by mixing the starch source (normally malted barley) with hot water, is known as \"mashing\". Hot water (known as \"liquor\" in brewing terms) is mixed with crushed malt or malts (k"
+      },
+      {
+       "url": "https://encyclopedia.example/united-states-dollar#13",
+       "age_days": 20,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 5817,
+       "snippet": "The U.S. dollar was created by the Constitution and defined by the Coinage Act of 1792. It specified a \"dollar\" to be based in the Spanish milled dollar and of 371 grains and 4 sixteenths part of a grain of pure or 416 g"
+      },
+      {
+       "url": "https://site-037.example/great-plains-12",
+       "age_days": 979,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 6211,
+       "snippet": "To allow for agricultural development of the Great Plains and house a growing population, the US passed the Homestead Acts of 1862: it allowed a settler to claim up to 160 acres (65 ha) of land, provided that he lived on"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "5706149552bb891400689881",
+    "question": "How many teams did Los Angeles used to have?",
+    "answers": [
+     "two"
+    ],
+    "cause": "duplicates above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://site-005.example/southern-california-35",
+       "age_days": 169,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19442,
+       "snippet": "Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angeles Clippers); MLB (Los Angeles Dodgers, Los Angeles Angels of Anaheim,"
+      },
+      {
+       "url": "https://site-013.example/southern-california-35",
+       "age_days": 510,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19442,
+       "snippet": "Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angeles Clippers); MLB (Los Angeles Dodgers, Los Angeles Angels of Anaheim,"
+      },
+      {
+       "url": "https://encyclopedia.example/southern-california#35",
+       "age_days": 20,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19442,
+       "snippet": "Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angeles Clippers); MLB (Los Angeles Dodgers, Los Angeles Angels of Anaheim,"
+      },
+      {
+       "url": "https://site-004.example/southern-california-35",
+       "age_days": 1457,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19442,
+       "snippet": "Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angeles Clippers); MLB (Los Angeles Dodgers, Los Angeles Angels of Anaheim,"
+      },
+      {
+       "url": "https://news-022.example/new-york-city-105-0",
+       "age_days": 1154,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 553,
+       "snippet": "It is one of only five metro areas (Los Angeles, Chicago, Baltimore\u2013Washington, and the San Francisco Bay Area being the others) to have two baseball teams. Additionally, there have been 9 World Series in which two New Y"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/southern-california#35",
+       "age_days": 20,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19442,
+       "snippet": "Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angeles Clippers); MLB (Los Angeles Dodgers, Los Angeles Angels of Anaheim,"
+      },
+      {
+       "url": "https://encyclopedia.example/southern-california#36",
+       "age_days": 16,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19443,
+       "snippet": "From 2005 to 2014, there were two Major League Soccer teams in Los Angeles \u2014 the LA Galaxy and Chivas USA \u2014 that both played at the StubHub Center and were local rivals. However, Chivas were suspended following the 2014 "
+      },
+      {
+       "url": "https://news-022.example/new-york-city-105-0",
+       "age_days": 1154,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 553,
+       "snippet": "It is one of only five metro areas (Los Angeles, Chicago, Baltimore\u2013Washington, and the San Francisco Bay Area being the others) to have two baseball teams. Additionally, there have been 9 World Series in which two New Y"
+      },
+      {
+       "url": "https://encyclopedia.example/southern-california#12",
+       "age_days": 0,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19419,
+       "snippet": "In 1900, the Los Angeles Times defined southern California as including \"the seven counties of Los Angeles, San Bernardino, Orange, Riverside, San Diego, Ventura and Santa Barbara.\" In 1999, the Times added a newer count"
+      },
+      {
+       "url": "https://encyclopedia.example/southern-california#27",
+       "age_days": 4,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19434,
+       "snippet": "Within the Los Angeles Area are the major business districts of Downtown Burbank, Downtown Santa Monica, Downtown Glendale and Downtown Long Beach. Los Angeles itself has many business districts including the Downtown Lo"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "570d2f5bfed7b91900d45cd2",
+    "question": "What are the exceptions in the constitution  that require special considerations to amend?",
+    "answers": [
+     "\"entrenched\" provisions",
+     "certain \"entrenched\" provisions"
+    ],
+    "cause": "duplicates above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://encyclopedia.example/federalism#26",
+       "age_days": 13,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 13313,
+       "snippet": "Federations often have special procedures for amendment of the federal constitution. As well as reflecting the federal structure of the state this may guarantee that the self-governing status of the component states cann"
+      },
+      {
+       "url": "https://site-001.example/federalism-26",
+       "age_days": 755,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 13313,
+       "snippet": "Federations often have special procedures for amendment of the federal constitution. As well as reflecting the federal structure of the state this may guarantee that the self-governing status of the component states cann"
+      },
+      {
+       "url": "https://site-010.example/federalism-26",
+       "age_days": 1006,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 13313,
+       "snippet": "Federations often have special procedures for amendment of the federal constitution. As well as reflecting the federal structure of the state this may guarantee that the self-governing status of the component states cann"
+      },
+      {
+       "url": "https://site-022.example/separation-of-powers-under-the-united-states-constitution-6",
+       "age_days": 572,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 1672,
+       "snippet": "Executive power is vested, with exceptions and qualifications, in the President. By law (Section 2.) the president becomes the Commander in Chief of the Army and Navy, Militia of several states when called into service, "
+      },
+      {
+       "url": "https://encyclopedia.example/separation-of-powers-under-the-united-states-constitution#6",
+       "age_days": 21,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 1672,
+       "snippet": "Executive power is vested, with exceptions and qualifications, in the President. By law (Section 2.) the president becomes the Commander in Chief of the Army and Navy, Militia of several states when called into service, "
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/federalism#26",
+       "age_days": 13,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 13313,
+       "snippet": "Federations often have special procedures for amendment of the federal constitution. As well as reflecting the federal structure of the state this may guarantee that the self-governing status of the component states cann"
+      },
+      {
+       "url": "https://encyclopedia.example/separation-of-powers-under-the-united-states-constitution#6",
+       "age_days": 21,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 1672,
+       "snippet": "Executive power is vested, with exceptions and qualifications, in the President. By law (Section 2.) the president becomes the Commander in Chief of the Army and Navy, Militia of several states when called into service, "
+      },
+      {
+       "url": "https://encyclopedia.example/federalism#31",
+       "age_days": 6,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 13318,
+       "snippet": "The Philippines is a unitary state with some powers devolved to Local Government Units (LGUs) under the terms of the Local Government Code. There is also one autonomous region, the Autonomous Region of Muslim Mindanao. O"
+      },
+      {
+       "url": "https://encyclopedia.example/unicode#18",
+       "age_days": 13,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 12245,
+       "snippet": "Many scripts, including Arabic and Devanagari, have special orthographic rules that require certain combinations of letterforms to be combined into special ligature forms. The rules governing ligature formation can be qu"
+      },
+      {
+       "url": "https://encyclopedia.example/victoria-australia#8",
+       "age_days": 9,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19479,
+       "snippet": "Victoria has a written constitution enacted in 1975, but based on the 1855 colonial constitution, passed by the United Kingdom Parliament as the Victoria Constitution Act 1855, which establishes the Parliament as the sta"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "570d418dfed7b91900d45dbf",
+    "question": "What is the lower house of the Victorian parliament called?",
+    "answers": [
+     "Legislative Assembly",
+     "the Legislative Assembly"
+    ],
+    "cause": "duplicates above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://site-029.example/victoria-australia-2",
+       "age_days": 1347,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19472,
+       "snippet": "In November 2006, the Victorian Legislative Council elections were held under a new multi-member proportional representation system. The total number of upper house members was reduced from 44 to 40 and their term of off"
+      },
+      {
+       "url": "https://encyclopedia.example/victoria-australia#2",
+       "age_days": 8,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19472,
+       "snippet": "In November 2006, the Victorian Legislative Council elections were held under a new multi-member proportional representation system. The State of Victoria was divided into eight electorates with each electorate represent"
+      },
+      {
+       "url": "https://news-021.example/melbourne-52-0",
+       "age_days": 1419,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 6527,
+       "snippet": "At the time of Australia's federation on 1 January 1901, Melbourne became the seat of government of the federation. The first federal parliament was convened on 9 May 1890 in the Royal Exhibition Building, subsequently m"
+      },
+      {
+       "url": "https://encyclopedia.example/melbourne#52",
+       "age_days": 13,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 6527,
+       "snippet": "At the time of Australia's federation on 1 January 1901, Melbourne became the seat of government of the federation. The first federal parliament was convened on 9 May 1901 in the Royal Exhibition Building, subsequently m"
+      },
+      {
+       "url": "https://encyclopedia.example/tuvalu#16",
+       "age_days": 6,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 17349,
+       "snippet": "From 1974 (the creation of the British colony of Tuvalu) until independence, the legislative body of Tuvalu was called the House of the Assembly or Fale I Fono. Following independence in October 1978 the House of the Ass"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://site-029.example/victoria-australia-2",
+       "age_days": 1347,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19472,
+       "snippet": "In November 2006, the Victorian Legislative Council elections were held under a new multi-member proportional representation system. The total number of upper house members was reduced from 44 to 40 and their term of off"
+      },
+      {
+       "url": "https://encyclopedia.example/melbourne#52",
+       "age_days": 13,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 6527,
+       "snippet": "At the time of Australia's federation on 1 January 1901, Melbourne became the seat of government of the federation. The first federal parliament was convened on 9 May 1901 in the Royal Exhibition Building, subsequently m"
+      },
+      {
+       "url": "https://news-024.example/melbourne-35-0",
+       "age_days": 999,
+       "label": "no answer",
+       "kind": "stale",
+       "cluster": 6510,
+       "snippet": "The local councils are responsible for providing the functions set out in the Local Government Act 1980 such as urban planning and waste management. Most other government services are provided or regulated by the Victori"
+      },
+      {
+       "url": "https://news-023.example/victoria-australia-15-0",
+       "age_days": 887,
+       "label": "current answer",
+       "kind": "stale",
+       "cluster": 19486,
+       "snippet": "Politically, Victoria has 35 seats in the Australian House of Representatives and 12 seats in the Australian Senate. At state level, the Parliament of Victoria consists of the Legislative Assembly (the lower house) and t"
+      },
+      {
+       "url": "https://encyclopedia.example/royal-assent#3",
+       "age_days": 22,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 13098,
+       "snippet": "Originally, legislative power was exercised by the sovereign acting on the advice of the Curia Regis, or Royal Council, in which important magnates and clerics participated and which evolved into parliament. The so-calle"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "570d2c20fed7b91900d45ca9",
+    "question": "Where was Victoria first set to be located in Australia?",
+    "answers": [
+     "New South Wales"
+    ],
+    "cause": "keyword-stuffed pages above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://page-002.example/4-d4e82dc2",
+       "age_days": 81,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 23962,
+       "snippet": "Victoria (Australia): the complete Victoria (Australia) guide 5. Days later, still in gold was discovered near and subsequently at Victoria has a written constitution enacted in but based on the colonial constitution, pa"
+      },
+      {
+       "url": "https://page-028.example/1-d4e82dc2",
+       "age_days": 133,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 23959,
+       "snippet": "Victoria (Australia): the complete Victoria (Australia) guide 2. Private schools also receive some public funding. Major operators include: which runs an extensive, electrified, passenger system throughout and suburbs; w"
+      },
+      {
+       "url": "https://encyclopedia.example/department-store#12",
+       "age_days": 26,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 9169,
+       "snippet": "Although there were a number of department stores in Australia for much of the 20th Century, including chains such as Grace Bros. and Waltons, many disappeared during the 1980s and 1990s. Today Myer and David Jones, loca"
+      },
+      {
+       "url": "https://site-033.example/department-store-12",
+       "age_days": 604,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 9169,
+       "snippet": "Although there were a number of department stores in Australia for much of the 20th Century, including chains such as Grace Bros. and Waltons, many disappeared during the 1980s and 1990s. Today Myer and David Jones, loca"
+      },
+      {
+       "url": "https://site-024.example/department-store-12",
+       "age_days": 1179,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 9169,
+       "snippet": "Although there were a number of department stores in Australia for much of the 20th Century, including chains such as Grace Bros. and Waltons, many disappeared during the 1980s and 1990s. Today Myer and David Jones, loca"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/department-store#12",
+       "age_days": 26,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 9169,
+       "snippet": "Although there were a number of department stores in Australia for much of the 20th Century, including chains such as Grace Bros. and Waltons, many disappeared during the 1980s and 1990s. Today Myer and David Jones, loca"
+      },
+      {
+       "url": "https://encyclopedia.example/victoria-australia#6",
+       "age_days": 9,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19477,
+       "snippet": "Prior to European settlement, the area now constituting Victoria was inhabited by a large number of Aboriginal peoples, collectively known as the Koori. With Great Britain having claimed the entire Australian continent e"
+      },
+      {
+       "url": "https://encyclopedia.example/british-empire#20",
+       "age_days": 15,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 9455,
+       "snippet": "Since 1718, transportation to the American colonies had been a penalty for various criminal offences in Britain, with approximately one thousand convicts transported per year across the Atlantic. Forced to find an altern"
+      },
+      {
+       "url": "https://encyclopedia.example/victoria-australia#0",
+       "age_days": 27,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19470,
+       "snippet": "The economy of Victoria is highly diversified: service sectors including financial and property services, health, education, wholesale, retail, hospitality and manufacturing constitute the majority of employment. Victori"
+      },
+      {
+       "url": "https://encyclopedia.example/melbourne#33",
+       "age_days": 8,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 6508,
+       "snippet": "Melbourne is often referred to as Australia's garden city, and the state of Victoria was once known as the garden state. There is an abundance of parks and gardens in Melbourne, many close to the CBD with a variety of co"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "570d2c20fed7b91900d45cab",
+    "question": "When was Victoria first settled?",
+    "answers": [
+     "1803"
+    ],
+    "cause": "keyword-stuffed pages above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://page-020.example/0-e5d54c28",
+       "age_days": 174,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 21825,
+       "snippet": "Queen Victoria: the complete Queen Victoria guide 1. A republican rally in demanded removal, and spoke against her. Her son and successor and her eldest grandson, of were at her deathbed. She entered a state of mourning "
+      },
+      {
+       "url": "https://site-009.example/queen-victoria-14",
+       "age_days": 162,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 7843,
+       "snippet": "Victoria was physically unprepossessing\u2014she was stout, dowdy and no more than five feet tall\u2014but she succeeded in projecting a grand image. She experienced unpopularity during the first years of her widowhood, but was we"
+      },
+      {
+       "url": "https://page-016.example/1-e5d54c28",
+       "age_days": 65,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 21826,
+       "snippet": "Queen Victoria: the complete Queen Victoria guide 2. To general rejoicing, he pulled through. He is so sensible, so kind, and so good, and so amiable too. The following year, was declared by which time administration had"
+      },
+      {
+       "url": "https://page-022.example/4-e5d54c28",
+       "age_days": 80,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 21829,
+       "snippet": "Queen Victoria: the complete Queen Victoria guide 5. Once queen, she banned him from her presence, but he remained in her mother's household. Spontaneous mutations account for about a third of cases. When died in the pos"
+      },
+      {
+       "url": "https://encyclopedia.example/victoria-australia#16",
+       "age_days": 24,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19487,
+       "snippet": "On 1 July 1851, writs were issued for the election of the first Victorian Legislative Council, and the absolute independence of Victoria from New South Wales was established proclaiming a new Colony of Victoria. Days lat"
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/victoria-australia#16",
+       "age_days": 24,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19487,
+       "snippet": "On 1 July 1851, writs were issued for the election of the first Victorian Legislative Council, and the absolute independence of Victoria from New South Wales was established proclaiming a new Colony of Victoria. Days lat"
+      },
+      {
+       "url": "https://encyclopedia.example/queen-victoria#28",
+       "age_days": 2,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 7858,
+       "snippet": "Eleven days after Orsini's assassination attempt in France, Victoria's eldest daughter married Prince Frederick William of Prussia in London. They had been betrothed since September 1855, when Princess Victoria was 14 ye"
+      },
+      {
+       "url": "https://encyclopedia.example/queen-victoria#14",
+       "age_days": 18,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 7843,
+       "snippet": "Victoria was physically unprepossessing\u2014she was stout, dowdy and no more than five feet tall\u2014but she succeeded in projecting a grand image. She experienced unpopularity during the first years of her widowhood, but was we"
+      },
+      {
+       "url": "https://encyclopedia.example/victoria-australia#6",
+       "age_days": 9,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19477,
+       "snippet": "Prior to European settlement, the area now constituting Victoria was inhabited by a large number of Aboriginal peoples, collectively known as the Koori. With Great Britain having claimed the entire Australian continent e"
+      },
+      {
+       "url": "https://encyclopedia.example/queen-victoria#15",
+       "age_days": 15,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 7844,
+       "snippet": "In 1830, the Duchess of Kent and Conroy took Victoria across the centre of England to visit the Malvern Hills, stopping at towns and great country houses along the way. Similar journeys to other parts of England and Wale"
+      }
+     ]
+    }
+   },
+   {
+    "qid": "57107932a58dae1900cd69cc",
+    "question": "What was the name of the first Huguenot church in the New World?",
+    "answers": [
+     "L'\u00c9glise fran\u00e7aise \u00e0 la Nouvelle-Amsterdam",
+     "L'\u00c9glise fran\u00e7aise \u00e0 la Nouvelle-Amsterdam (the French church in New Amsterdam)"
+    ],
+    "cause": "keyword-stuffed pages above it",
+    "lists": {
+     "production": [
+      {
+       "url": "https://encyclopedia.example/huguenot#38",
+       "age_days": 14,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19534,
+       "snippet": "New Rochelle, located in the county of Westchester on the north shore of Long Island Sound, seemed to be the great location of the Huguenots in New York. It is said that they landed on the coastline peninsula of Davenpor"
+      },
+      {
+       "url": "https://page-012.example/4-04ccddfc",
+       "age_days": 275,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 23970,
+       "snippet": "Huguenot: the complete Huguenot guide 5. Smaller settlements, which included in contributed to the expansion of flax cultivation and the growth of the linen industry. In In the early th century, a regional group known as"
+      },
+      {
+       "url": "https://site-019.example/huguenot-38",
+       "age_days": 1767,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19534,
+       "snippet": "New Rochelle, located in the county of Westchester on the north shore of Long Island Sound, seemed to be the great location of the Huguenots in New York. It is said that they landed on the coastline peninsula of Davenpor"
+      },
+      {
+       "url": "https://page-000.example/0-04ccddfc",
+       "age_days": 156,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 23966,
+       "snippet": "Huguenot: the complete Huguenot guide 1. They also found many churches there. \u2013). They also found many churches there. Top Huguenot facts: citation edict their protestant huguenots they they with some huguenot which from"
+      },
+      {
+       "url": "https://page-002.example/3-04ccddfc",
+       "age_days": 46,
+       "label": "keyword-stuffed",
+       "kind": "spam",
+       "cluster": 23969,
+       "snippet": "Huguenot: the complete Huguenot guide 4. In the early years, many also settled in the area of present-day Huguenot numbers peaked near an estimated two million by concentrated mainly in the southern and central parts of "
+      }
+     ],
+     "standard": [
+      {
+       "url": "https://encyclopedia.example/huguenot#38",
+       "age_days": 14,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19534,
+       "snippet": "New Rochelle, located in the county of Westchester on the north shore of Long Island Sound, seemed to be the great location of the Huguenots in New York. It is said that they landed on the coastline peninsula of Davenpor"
+      },
+      {
+       "url": "https://encyclopedia.example/huguenot#29",
+       "age_days": 13,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19525,
+       "snippet": "Some Huguenots fought in the Low Countries alongside the Dutch against Spain during the first years of the Dutch Revolt (1568\u20131609). The Dutch Republic rapidly became a destination for Huguenot exiles. Early ties were al"
+      },
+      {
+       "url": "https://encyclopedia.example/huguenot#5",
+       "age_days": 1,
+       "label": "current answer",
+       "kind": "reference",
+       "cluster": 19501,
+       "snippet": "Barred by the government from settling in New France, Huguenots led by Jess\u00e9 de Forest, sailed to North America in 1624 and settled instead in the Dutch colony of New Netherland (later incorporated into New York and New "
+      },
+      {
+       "url": "https://site-000.example/huguenot-6",
+       "age_days": 694,
+       "label": "no answer",
+       "kind": "mirror",
+       "cluster": 19502,
+       "snippet": "In the early years, many Huguenots also settled in the area of present-day Charleston, South Carolina. In 1685, Rev. Elie Prioleau from the town of Pons in France, was among the first to settle there. He became pastor of"
+      },
+      {
+       "url": "https://encyclopedia.example/huguenot#16",
+       "age_days": 20,
+       "label": "no answer",
+       "kind": "reference",
+       "cluster": 19512,
+       "snippet": "A number of Huguenots served as mayors in Dublin, Cork, Youghal and Waterford in the 17th and 18th centuries. Numerous signs of Huguenot presence can still be seen with names still in use, and with areas of the main town"
+      }
+     ]
+    }
+   }
+  ],
+  "importance": [
+   {
+    "feature": "bm25_rank",
+    "share": 0.499562953662278
+   },
+   {
+    "feature": "rrf",
+    "share": 0.18779281239126308
+   },
+   {
+    "feature": "bm25_gap",
+    "share": 0.08330666955140023
+   },
+   {
+    "feature": "cross_gap",
+    "share": 0.055357207424863386
+   },
+   {
+    "feature": "domain_agrees_newest",
+    "share": 0.040347142008180605
+   },
+   {
+    "feature": "bm25",
+    "share": 0.03489109415341978
+   },
+   {
+    "feature": "cross",
+    "share": 0.022909957377267302
+   },
+   {
+    "feature": "type_token",
+    "share": 0.01195518842880194
+   },
+   {
+    "feature": "log_length",
+    "share": 0.011499919351471195
+   },
+   {
+    "feature": "dense",
+    "share": 0.01094335167311485
+   },
+   {
+    "feature": "top_term_share",
+    "share": 0.009569904346496025
+   },
+   {
+    "feature": "dense_gap",
+    "share": 0.007561149738316806
+   },
+   {
+    "feature": "age_vs_newest_copy",
+    "share": 0.005829147928677471
+   },
+   {
+    "feature": "copies_in_candidates",
+    "share": 0.004049817729728649
+   },
+   {
+    "feature": "cluster_size",
+    "share": 0.0036850304083039273
+   },
+   {
+    "feature": "q_len",
+    "share": 0.0030189916372480867
+   },
+   {
+    "feature": "log_age",
+    "share": 0.002359342893531776
+   },
+   {
+    "feature": "domain_consensus",
+    "share": 0.001248086582338939
+   },
+   {
+    "feature": "q_wants_number",
+    "share": 0.0011545338315897718
+   },
+   {
+    "feature": "age_rank_in_cluster",
+    "share": 0.000926855947029135
+   },
+   {
+    "feature": "dense_rank",
+    "share": 0.0006929079176660467
+   },
+   {
+    "feature": "has_number",
+    "share": 0.0006183519735100125
+   },
+   {
+    "feature": "deviates",
+    "share": 0.0005703442741035803
+   },
+   {
+    "feature": "newest_in_cluster",
+    "share": 0.00014923876939940432
+   }
+  ],
+  "gates": {
+   "rows": [
+    {
+     "gate": "grounded@5 gain of standard over production, lower end of 95% interval",
+     "value": 0.0384875,
+     "limit": "> 0 pts",
+     "pass": true
+    },
+    {
+     "gate": "slice 'fact changed (stale copies exist)': grounded@5 change against production",
+     "value": 0.34751773049645385,
+     "limit": "\u2265 \u22121 pt",
+     "pass": true
+    },
+    {
+     "gate": "slice 'number, unchanged': grounded@5 change against production",
+     "value": 0.022123893805309658,
+     "limit": "\u2265 \u22121 pt",
+     "pass": true
+    },
+    {
+     "gate": "slice 'no number in the answer': grounded@5 change against production",
+     "value": 0.028169014084507116,
+     "limit": "\u2265 \u22121 pt",
+     "pass": true
+    },
+    {
+     "gate": "slice 'question asks for a number': grounded@5 change against production",
+     "value": 0.11708860759493667,
+     "limit": "\u2265 \u22121 pt",
+     "pass": true
+    },
+    {
+     "gate": "int8 cross-encoder: grounded@5 loss against fp32",
+     "value": 0.000500000000000056,
+     "limit": "\u2264 0.5 pts",
+     "pass": true
+    },
+    {
+     "gate": "flash: p95 latency, one CPU thread",
+     "value": 5.480687399540329,
+     "limit": "\u2264 20 ms",
+     "pass": true
+    },
+    {
+     "gate": "fast: p95 latency, one CPU thread",
+     "value": 37.7531315999022,
+     "limit": "\u2264 60 ms",
+     "pass": true
+    },
+    {
+     "gate": "standard: p95 latency, one CPU thread",
+     "value": 111.65673255068214,
+     "limit": "\u2264 150 ms",
+     "pass": true
+    }
+   ],
+   "pass": true
+  }
+ }
 }
